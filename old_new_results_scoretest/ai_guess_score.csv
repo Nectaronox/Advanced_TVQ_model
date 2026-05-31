@@ -1,0 +1,2 @@
+support_exact,support_f1,support_precision,support_recall,coeff_error,rollout_nrmse,n_active_terms,n_true_terms,guess_path
+False,0.0,0.0,0.0,0.9999999999993391,1.4177969992476325,0,4,old_new_results\ai_guess_template_seed0.json

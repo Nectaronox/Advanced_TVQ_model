@@ -1,0 +1,2 @@
+epoch,model,label_count,train_loss,train_acc,test_loss,test_acc
+1,supervised_cnn,300,1.0177607242266338,0.52,0.9067887981732686,0.5583333333333333

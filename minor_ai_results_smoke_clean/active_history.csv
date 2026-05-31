@@ -1,0 +1,2 @@
+round,policy,labeled_count,unlabeled_count,train_loss,train_acc,test_loss,test_acc
+0,tvq,9,5991,1.1053602695465088,0.4444444444444444,1.0953123683929444,0.4093333333333333

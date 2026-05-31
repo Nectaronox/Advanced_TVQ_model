@@ -1,0 +1,9 @@
+{
+  "subset": "FD001",
+  "policy": "disagreement",
+  "final_verified_windows": 224,
+  "final_rmse": 19.418478998429592,
+  "final_mae": 16.071546131393937,
+  "final_nasa_score": 781.5108143990246,
+  "checkpoint": "nasa_compare_fd001\\disagreement_s4\\checkpoint.json"
+}

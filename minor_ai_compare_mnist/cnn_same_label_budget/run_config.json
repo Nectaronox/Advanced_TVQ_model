@@ -1,0 +1,47 @@
+{
+  "dataset_info": {
+    "name": "mnist",
+    "input_shape": [
+      1,
+      28,
+      28
+    ],
+    "num_classes": 10,
+    "class_names": [
+      "0",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9"
+    ],
+    "train_size": 60000,
+    "test_size": 10000
+  },
+  "args": {
+    "dataset": "mnist",
+    "data_dir": "data",
+    "download": true,
+    "output": "minor_ai_compare_mnist\\cnn_same_label_budget",
+    "seed": 7,
+    "epochs": 70,
+    "batch_size": 256,
+    "lr": 0.001,
+    "weight_decay": 0.0001,
+    "hidden": 128,
+    "dropout": 0.1,
+    "train_limit": 0,
+    "test_limit": 0,
+    "label_limit": 868,
+    "device": "auto",
+    "amp": true,
+    "num_workers": 0
+  },
+  "device": "cuda",
+  "cuda_name": "NVIDIA GeForce RTX 5080 Laptop GPU",
+  "train_label_count": 868
+}

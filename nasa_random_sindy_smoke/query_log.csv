@@ -1,0 +1,5 @@
+qid,unit,end_cycle,selected_rank,policy,round
+train_u0054_c0140,54,140,1,random,0
+train_u0009_c0080,9,80,2,random,0
+train_u0048_c0210,48,210,3,random,0
+train_u0022_c0200,22,200,4,random,0

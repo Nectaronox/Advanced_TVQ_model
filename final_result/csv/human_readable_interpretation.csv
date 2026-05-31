@@ -1,0 +1,8 @@
+question,csv_to_open,column_to_check,good_direction,observed_result,verdict
+Does TVQ find the true terms faster than random?,demo_key_results.csv,support_rate at t=2,higher is better,"TVQ=1.000, Random=0.583",Supports the main Duffing claim
+Does TVQ reduce prediction error faster?,demo_key_results.csv,median_nrmse at t=1 and t=2,lower is better,t=1 TVQ=0.168 vs Random=50.695; t=2 TVQ=0.00635 vs Random=0.09145,Strongly supports active querying
+Does TVQ recover accurate coefficients?,demo_key_results.csv,mean_coeff_err at t=4,lower is better,"TVQ=0.00621, Random=0.01090",TVQ is better in the focused demo
+Does TVQ ask more revealing Duffing questions?,demo_key_results.csv,mean_abs_qx at t=1 and t=2,larger is better for exposing cubic term,t=1 TVQ=2.166 vs Random=0.687; t=2 TVQ=2.228 vs Random=0.969,Supports the high-amplitude question mechanism
+Is the full pipeline executable across systems?,core_final_results.csv,support_rate final,higher is better,Duffing/Lorenz/Lotka all final support_rate=1.0,Pipeline works end-to-end
+Which method is best on final Duffing coefficient error?,core_final_results.csv,mean_coeff_err for Duffing,lower is better,"TVQ+=0.00413, Fisher=0.00534, Random=0.02220",TVQ+ is best on Duffing final coefficient error
+Was Lean verification successful?,lean_verification.csv,status,success,success,Formal verifier skeleton builds

@@ -1,0 +1,9 @@
+{
+  "subset": "FD001",
+  "policy": "fisher",
+  "final_verified_windows": 224,
+  "final_rmse": 21.259553110163463,
+  "final_mae": 17.825416648563706,
+  "final_nasa_score": 677.8968561516407,
+  "checkpoint": "nasa_compare_fd001\\fisher_s0\\checkpoint.json"
+}

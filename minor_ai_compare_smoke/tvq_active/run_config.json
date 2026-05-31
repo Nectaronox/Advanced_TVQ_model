@@ -1,0 +1,54 @@
+{
+  "dataset_info": {
+    "name": "spiral",
+    "input_shape": [
+      2
+    ],
+    "num_classes": 3,
+    "class_names": [
+      "spiral_0",
+      "spiral_1",
+      "spiral_2"
+    ],
+    "train_size": 300,
+    "test_size": 120
+  },
+  "args": {
+    "dataset": "synthetic",
+    "data_dir": "data",
+    "download": false,
+    "output": "minor_ai_compare_smoke\\tvq_active",
+    "policy": "tvq",
+    "seed": 7,
+    "rounds": 0,
+    "initial_per_class": 2,
+    "query_size": 4,
+    "score_pool_size": 16,
+    "mc_passes": 1,
+    "epochs_per_round": 1,
+    "batch_size": 32,
+    "lr": 0.001,
+    "weight_decay": 0.0001,
+    "hidden": 128,
+    "dropout": 0.1,
+    "train_limit": 300,
+    "test_limit": 120,
+    "device": "auto",
+    "amp": false,
+    "num_workers": 0,
+    "lambda_target": 0.42,
+    "lambda_epistemic": 0.3,
+    "lambda_balance": 0.14,
+    "lambda_diversity": 0.12,
+    "lambda_cost": 0.02
+  },
+  "tvq_weights": {
+    "target_entropy": 0.42,
+    "epistemic": 0.3,
+    "class_balance": 0.14,
+    "diversity": 0.12,
+    "cost": 0.02
+  },
+  "device": "cuda",
+  "cuda_name": "NVIDIA GeForce RTX 5080 Laptop GPU"
+}

@@ -1,0 +1,13 @@
+item,value
+python_executable,C:\adp_lab\.venv\Scripts\python.exe
+python_version,"3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]"
+numpy_version,2.4.6
+numpy_path,C:\adp_lab\.venv\Lib\site-packages\numpy\__init__.py
+pandas_version,3.0.3
+pandas_path,C:\adp_lab\.venv\Lib\site-packages\pandas\__init__.py
+scipy_version,1.17.1
+scipy_path,C:\adp_lab\.venv\Lib\site-packages\scipy\__init__.py
+matplotlib_version,3.10.9
+matplotlib_path,C:\adp_lab\.venv\Lib\site-packages\matplotlib\__init__.py
+core_command,.venv\Scripts\python.exe -B run_all_experiments.py --systems duffing lotka lorenz --policies random fisher tvq_plus --seeds 12 --budget 4 --output final_result\core_run
+demo_command,.venv\Scripts\python.exe -B active_sindy_tvq_demo.py --output final_result\demo_run

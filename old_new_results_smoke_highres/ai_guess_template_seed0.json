@@ -1,0 +1,51 @@
+{
+  "challenge": "old_new_seed_0",
+  "feature_names": [
+    "1",
+    "x",
+    "v",
+    "x²",
+    "xv",
+    "v²",
+    "x³"
+  ],
+  "state_derivatives": [
+    "dx/dt",
+    "dv/dt"
+  ],
+  "coefficient_matrix_shape": [
+    7,
+    2
+  ],
+  "coefficients": [
+    [
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0
+    ]
+  ],
+  "notes": "Rows follow feature_names; columns follow state_derivatives."
+}

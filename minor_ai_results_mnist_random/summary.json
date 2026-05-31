@@ -1,0 +1,7 @@
+{
+  "best_test_acc": 0.8689,
+  "final_test_acc": 0.8689,
+  "final_labeled_count": 868,
+  "checkpoint_best": "minor_ai_results_mnist_random\\checkpoint_best.pt",
+  "checkpoint_last": "minor_ai_results_mnist_random\\checkpoint_last.pt"
+}

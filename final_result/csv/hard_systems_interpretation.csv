@@ -1,0 +1,6 @@
+question,csv_to_open,column_to_check,good_direction,observed_result,verdict
+Does harder Forced Duffing run work?,forced_duffing_budget8_raw_results.csv,row count,more than zero,324 rows,Simulation completed
+Does TVQ+ recover true support better than Random by budget 8?,forced_duffing_budget8_final_results.csv,support_rate,higher is better,"TVQ+=0.750, Random=0.250, Fisher=0.667",TVQ+ is best at final support recovery
+Does TVQ+ predict target rollout better by budget 8?,forced_duffing_budget8_final_results.csv,median_nrmse,lower is better,"TVQ+=0.001009, Random=0.002230, Fisher=0.001093",TVQ+ is best or tied-best
+Does TVQ+ reduce coefficient error vs Random by budget 8?,forced_duffing_budget8_final_results.csv,mean_coeff_err,lower is better,"TVQ+=0.0505, Random=0.0979, Fisher=0.0558",TVQ+ beats Random and slightly beats Fisher
+Is Forced Duffing actually harder than plain Duffing?,forced_duffing_budget8_key_results.csv,support_rate trajectory,harder means lower recovery early,Forced Duffing TVQ+ support t=4 is 0.250; plain Duffing TVQ support t=2 was 1.000,"Yes, much harder"

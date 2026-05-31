@@ -1,0 +1,4 @@
+model,best_test_acc,final_test_acc,final_labeled_count,label_count,output
+tvq_active,0.36666666666666664,0.36666666666666664,6,6,minor_ai_compare_smoke\tvq_active
+random_active,0.36666666666666664,0.36666666666666664,6,6,minor_ai_compare_smoke\random_active
+cnn_full,0.5583333333333333,0.5583333333333333,300,300,minor_ai_compare_smoke\cnn_full

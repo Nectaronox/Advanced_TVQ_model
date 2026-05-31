@@ -1,0 +1,10 @@
+{
+  "checkpoint": "nasa_tvq_sindy_smoke\\checkpoint.json",
+  "subset": "FD001",
+  "test_units": 100,
+  "rmse": 30.50831301217205,
+  "mae": 24.134725628948853,
+  "nasa_score": 5653.50568759531,
+  "mean_pred": 93.44334190992619,
+  "mean_true": 74.45
+}

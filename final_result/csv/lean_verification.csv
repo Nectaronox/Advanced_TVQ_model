@@ -1,0 +1,5 @@
+item,value
+command,lake build
+workdir,C:\adp_lab\TruthVerifier
+status,success
+message,Build completed successfully.

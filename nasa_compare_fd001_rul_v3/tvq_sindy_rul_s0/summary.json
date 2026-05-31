@@ -1,0 +1,9 @@
+{
+  "subset": "FD001",
+  "policy": "tvq_sindy_rul",
+  "final_verified_windows": 224,
+  "final_rmse": 21.794357626002768,
+  "final_mae": 15.718566558508092,
+  "final_nasa_score": 15601.530609083446,
+  "checkpoint": "nasa_compare_fd001_rul_v3\\tvq_sindy_rul_s0\\checkpoint.json"
+}

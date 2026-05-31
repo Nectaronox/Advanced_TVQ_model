@@ -1,0 +1,22 @@
+\begin{table}[t]
+\centering
+\caption{Final performance after all oracle queries. Bold indicates best per system.}
+\label{tab:results}
+\begin{tabular}{llcccc}
+\toprule
+System & Method & NRMSE$\downarrow$ & Recovery$\uparrow$ & Coeff. Err$\downarrow$ & F1$\uparrow$ \\
+\midrule
+  Duffing Oscillator & Fisher D-opt & \textbf{0.239} & \textbf{0.500} & 0.089 & \textbf{0.944} \\
+  Duffing Oscillator & Random & 0.565 & \textbf{0.500} & 0.211 & 0.875 \\
+  Duffing Oscillator & TVQ+ (Ours) & 0.241 & \textbf{0.500} & \textbf{0.089} & \textbf{0.944} \\
+\midrule
+  Lorenz System & Fisher D-opt & \textbf{0.001} & \textbf{1.000} & \textbf{0.000} & \textbf{1.000} \\
+  Lorenz System & Random & 0.001 & \textbf{1.000} & 0.000 & \textbf{1.000} \\
+  Lorenz System & TVQ+ (Ours) & 0.004 & \textbf{1.000} & \textbf{0.000} & \textbf{1.000} \\
+\midrule
+  Lotka–Volterra & Fisher D-opt & 0.001 & \textbf{1.000} & 0.000 & \textbf{1.000} \\
+  Lotka–Volterra & Random & \textbf{0.000} & \textbf{1.000} & \textbf{0.000} & \textbf{1.000} \\
+  Lotka–Volterra & TVQ+ (Ours) & 0.001 & \textbf{1.000} & 0.000 & \textbf{1.000} \\
+\bottomrule
+\end{tabular}
+\end{table}

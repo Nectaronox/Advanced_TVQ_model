@@ -1,0 +1,14 @@
+\begin{table}[t]
+\centering
+\caption{Final performance after all oracle queries. Bold indicates best per system.}
+\label{tab:results}
+\begin{tabular}{llcccc}
+\toprule
+System & Method & NRMSE$\downarrow$ & Recovery$\uparrow$ & Coeff. Err$\downarrow$ & F1$\uparrow$ \\
+\midrule
+  coupledduffing & Fisher D-opt & 0.002 & \textbf{1.000} & 0.002 & \textbf{1.000} \\
+  coupledduffing & Random & 8.428 & 0.750 & 0.128 & 0.967 \\
+  coupledduffing & TVQ+ (Ours) & \textbf{0.002} & \textbf{1.000} & \textbf{0.002} & \textbf{1.000} \\
+\bottomrule
+\end{tabular}
+\end{table}

@@ -1,0 +1,16 @@
+Ground truth:
+dx/dt = +1.000*v
+dv/dt = -1.000*x -0.200*v -0.500*x^3
+
+[random] final equation from seed=2:
+dx/dt = + 1.002*v
+dv/dt = - 1.002*x - 0.192*v - 0.442*x^3
+
+[fisher] final equation from seed=2:
+dx/dt = + 0.999*v
+dv/dt = - 1.011*x - 0.198*v - 0.496*x^3
+
+[tvq] final equation from seed=2:
+dx/dt = + 0.999*v
+dv/dt = - 1.014*x - 0.199*v - 0.496*x^3
+

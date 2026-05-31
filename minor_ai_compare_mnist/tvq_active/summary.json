@@ -1,0 +1,7 @@
+{
+  "best_test_acc": 0.89,
+  "final_test_acc": 0.89,
+  "final_labeled_count": 868,
+  "checkpoint_best": "minor_ai_compare_mnist\\tvq_active\\checkpoint_best.pt",
+  "checkpoint_last": "minor_ai_compare_mnist\\tvq_active\\checkpoint_last.pt"
+}

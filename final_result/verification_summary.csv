@@ -1,0 +1,15 @@
+item,value
+venv_python,C:\adp_lab\.venv\Scripts\python.exe
+packages_installed_in_venv,"numpy,pandas,scipy,matplotlib"
+demo_rows,180
+core_raw_rows,540
+core_systems,"duffing,lorenz,lotka"
+core_policies,"fisher,random,tvq_plus"
+core_seeds,12
+core_budget,4
+duffing_demo_tvq_support_rate_t2,1.0
+duffing_demo_random_support_rate_t2,0.5833333333333334
+duffing_demo_tvq_median_nrmse_t2,0.0063504663679358
+core_final_duffing_best_coeff_error_policy,tvq_plus
+core_final_duffing_best_coeff_error,0.0041327412032166
+lean_build,success

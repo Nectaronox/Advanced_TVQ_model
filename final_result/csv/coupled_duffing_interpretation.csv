@@ -1,0 +1,7 @@
+question,csv_to_open,column_to_check,good_direction,observed_result,verdict
+Does the very hard coupled system run?,coupled_duffing_budget6_raw_results.csv,row count,more than zero,252 rows,Simulation completed
+Is this harder than plain Duffing?,coupled_duffing_budget6_key_results.csv,early median_nrmse/support_rate,harder means high error and low support early,At t=2 TVQ+ median_nrmse=100 and support_rate=0,Much harder than plain Duffing
+Does TVQ+ recover true support by budget 6?,coupled_duffing_budget6_final_results.csv,support_rate,higher is better,"TVQ+=1.000, Fisher=1.000, Random=0.750",Active methods recover support more reliably
+Does TVQ+ predict the target rollout best at budget 6?,coupled_duffing_budget6_final_results.csv,median_nrmse,lower is better,"TVQ+=0.001363, Fisher=0.001570, Random=0.002870",TVQ+ is best final prediction
+Does TVQ+ estimate coefficients best at budget 6?,coupled_duffing_budget6_final_results.csv,mean_coeff_err,lower is better,"TVQ+=0.001935, Fisher=0.002006, Random=0.128412",TVQ+ is best final coefficient accuracy
+Does TVQ+ choose stronger physical interventions?,coupled_duffing_budget6_aggregated_results.csv,query norm from validation output,larger than random indicates active probing,"TVQ+ mean |q|=2.120, Random=1.572",Supports active high-amplitude probing

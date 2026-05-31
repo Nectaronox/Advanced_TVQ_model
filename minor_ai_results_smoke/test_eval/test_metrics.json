@@ -1,0 +1,8 @@
+{
+  "checkpoint": "minor_ai_results_smoke\\checkpoint_best.pt",
+  "dataset": "synthetic",
+  "test_size": 1500,
+  "test_loss": 1.0706720787684123,
+  "test_acc": 0.5446666666666666,
+  "device": "cuda"
+}

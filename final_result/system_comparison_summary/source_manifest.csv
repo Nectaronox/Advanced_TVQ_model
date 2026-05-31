@@ -1,0 +1,5 @@
+system,source_file,note,n_rows,n_seeds,budget,noise
+Duffing oscillator,C:\adp_lab\final_result\csv\core_raw_results.csv,plain Duffing; sigma=0.01; budget=4,180,12,4,[0.01]
+Forced Duffing,C:\adp_lab\final_result\csv\forced_duffing_budget8_raw_results.csv,forced autonomous Duffing; sigma=0.01; budget=8,324,12,8,[0.01]
+Coupled Forced Duffing,C:\adp_lab\final_result\csv\coupled_duffing_budget6_raw_results.csv,coupled forced Duffing; sigma=0.01; budget=6,252,12,6,[0.01]
+Quadratic Drag Projectile,C:\adp_lab\final_result\csv\drag_projectile_noise005_budget2_raw_results.csv,quadratic drag projectile; sigma=0.05; budget=2,108,12,2,[0.05]

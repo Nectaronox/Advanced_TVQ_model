@@ -1,0 +1,7 @@
+{
+  "best_test_acc": 0.5446666666666666,
+  "final_test_acc": 0.5446666666666666,
+  "final_labeled_count": 15,
+  "checkpoint_best": "minor_ai_results_smoke\\checkpoint_best.pt",
+  "checkpoint_last": "minor_ai_results_smoke\\checkpoint_last.pt"
+}

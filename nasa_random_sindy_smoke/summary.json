@@ -1,0 +1,9 @@
+{
+  "subset": "FD001",
+  "policy": "random",
+  "final_verified_windows": 12,
+  "final_rmse": 23.1663035555488,
+  "final_mae": 17.588050432030283,
+  "final_nasa_score": 4537.808835942208,
+  "checkpoint": "nasa_random_sindy_smoke\\checkpoint.json"
+}

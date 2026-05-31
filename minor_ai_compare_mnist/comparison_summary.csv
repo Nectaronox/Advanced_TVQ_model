@@ -1,0 +1,5 @@
+model,best_test_acc,final_test_acc,final_labeled_count,label_count,output
+tvq_active,0.89,0.89,868,868,minor_ai_compare_mnist\tvq_active
+random_active,0.8689,0.8689,868,868,minor_ai_compare_mnist\random_active
+cnn_full,0.9793,0.9793,60000,60000,minor_ai_compare_mnist\cnn_full
+cnn_same_label_budget,0.9361,0.9274,868,868,minor_ai_compare_mnist\cnn_same_label_budget

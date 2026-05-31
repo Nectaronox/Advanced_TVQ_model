@@ -1,0 +1,13 @@
+idx,true_label,pred_label,true_name,pred_name,confidence,correct
+869,2,0,spiral_2,spiral_0,0.3550628423690796,False
+341,2,2,spiral_2,spiral_2,0.3705208897590637,True
+841,0,0,spiral_0,spiral_0,0.3801230788230896,True
+1231,0,0,spiral_0,spiral_0,0.38850969076156616,True
+894,1,1,spiral_1,spiral_1,0.3534102439880371,True
+158,0,1,spiral_0,spiral_1,0.35116711258888245,False
+31,0,0,spiral_0,spiral_0,0.3787168860435486,True
+799,2,1,spiral_2,spiral_1,0.3551872670650482,False
+301,0,1,spiral_0,spiral_1,0.3450835943222046,False
+886,2,1,spiral_2,spiral_1,0.3608122169971466,False
+226,1,1,spiral_1,spiral_1,0.3566860258579254,True
+905,0,0,spiral_0,spiral_0,0.34955525398254395,True

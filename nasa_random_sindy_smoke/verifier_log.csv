@@ -1,0 +1,13 @@
+qid,accepted,reason,unit,end_cycle,rul
+train_u0007_c0130,True,accepted,7,130,125.0
+train_u0003_c0020,True,accepted,3,20,125.0
+train_u0001_c0080,True,accepted,1,80,112.0
+train_u0008_c0020,True,accepted,8,20,125.0
+train_u0005_c0120,True,accepted,5,120,125.0
+train_u0002_c0090,True,accepted,2,90,125.0
+train_u0006_c0080,True,accepted,6,80,108.0
+train_u0004_c0150,True,accepted,4,150,39.0
+train_u0054_c0140,True,accepted,54,140,117.0
+train_u0009_c0080,True,accepted,9,80,121.0
+train_u0048_c0210,True,accepted,48,210,21.0
+train_u0022_c0200,True,accepted,22,200,2.0

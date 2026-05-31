@@ -1,0 +1,13 @@
+# Core scientific stack already present in this workspace:
+numpy
+pandas
+matplotlib
+
+# Install PyTorch with the official command for your CUDA version:
+# https://pytorch.org/get-started/locally/
+#
+# Example for Windows + CUDA 12.8:
+# .\.venv\Scripts\python.exe -m pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu128
+torch
+torchvision
+

@@ -1,0 +1,8 @@
+{
+  "model": "supervised_cnn",
+  "best_test_acc": 0.9793,
+  "final_test_acc": 0.9793,
+  "label_count": 60000,
+  "checkpoint_best": "minor_ai_compare_mnist\\cnn_full\\checkpoint_best.pt",
+  "checkpoint_last": "minor_ai_compare_mnist\\cnn_full\\checkpoint_last.pt"
+}

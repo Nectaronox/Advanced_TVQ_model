@@ -1,0 +1,3 @@
+version,policy,oracle_queries,mean_nrmse,median_nrmse,support_rate,mean_coeff_error,mean_support_f1
+new_tvq_pipeline,tvq_plus,2,0.030789018354137044,0.006812007281359087,1.0,0.013678554472752331,0.9999999999992499
+old_naive_data_only,none,0,83.60841599225468,100.0,0.0,3.012417763543395,0.5808302808297784

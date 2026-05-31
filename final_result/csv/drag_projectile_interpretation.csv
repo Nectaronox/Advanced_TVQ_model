@@ -1,0 +1,7 @@
+question,csv_to_open,column_to_check,good_direction,observed_result,verdict
+Does noisy drag projectile run?,drag_projectile_noise005_budget2_raw_results.csv,row count,more than zero,108 rows,Simulation completed in .venv
+Does TVQ+ recover drag support best under noise?,drag_projectile_noise005_budget2_final_results.csv,support_rate,higher is better,"TVQ+=1.000, Fisher=0.833, Random=0.333",TVQ+ is best
+Does TVQ+ predict the target trajectory best?,drag_projectile_noise005_budget2_final_results.csv,median_nrmse,lower is better,"TVQ+=0.000806, Fisher=0.000664, Random=1.097579",TVQ+/Fisher both strong; TVQ+ crushes Random
+Does TVQ+ estimate coefficients best?,drag_projectile_noise005_budget2_final_results.csv,mean_coeff_err,lower is better,"TVQ+=0.000431, Fisher=0.324810, Random=0.053048",TVQ+ is much best
+Why does this separate methods?,drag_projectile_noise005_budget2_key_results.csv,support_rate and coefficient error at t=2,TVQ robust under noisy high-speed drag,Noisy extreme Fisher queries recover support often but coefficients degrade,Shows TVQ target/cost balance
+Physical interpretation,drag_projectile_noise005_budget2_key_results.csv,support_rate,higher means drag law found,"TVQ+ finds px_dot=vx, py_dot=vy, vx_dot=-k|v|vx, vy_dot=-g-k|v|vy in 100%",Good drag-force experiment

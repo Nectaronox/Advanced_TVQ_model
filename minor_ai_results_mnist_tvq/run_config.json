@@ -1,0 +1,63 @@
+{
+  "dataset_info": {
+    "name": "mnist",
+    "input_shape": [
+      1,
+      28,
+      28
+    ],
+    "num_classes": 10,
+    "class_names": [
+      "0",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9"
+    ],
+    "train_size": 60000,
+    "test_size": 10000
+  },
+  "args": {
+    "dataset": "mnist",
+    "data_dir": "data",
+    "download": true,
+    "output": "minor_ai_results_mnist_tvq",
+    "policy": "tvq",
+    "seed": 7,
+    "rounds": 6,
+    "initial_per_class": 10,
+    "query_size": 128,
+    "score_pool_size": 4096,
+    "mc_passes": 8,
+    "epochs_per_round": 10,
+    "batch_size": 256,
+    "lr": 0.001,
+    "weight_decay": 0.0001,
+    "hidden": 128,
+    "dropout": 0.1,
+    "train_limit": 0,
+    "test_limit": 0,
+    "device": "auto",
+    "amp": true,
+    "num_workers": 0,
+    "lambda_target": 0.42,
+    "lambda_epistemic": 0.3,
+    "lambda_balance": 0.14,
+    "lambda_diversity": 0.12,
+    "lambda_cost": 0.02
+  },
+  "tvq_weights": {
+    "target_entropy": 0.42,
+    "epistemic": 0.3,
+    "class_balance": 0.14,
+    "diversity": 0.12,
+    "cost": 0.02
+  },
+  "device": "cuda",
+  "cuda_name": "NVIDIA GeForce RTX 5080 Laptop GPU"
+}
