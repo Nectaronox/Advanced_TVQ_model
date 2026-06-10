@@ -1,0 +1,97 @@
+system,system_label,method,method_label,seed,budget,final_nrmse,final_support,final_coeff_error,first_support_t,auc_nrmse,auc_support
+dragprojectile,Quadratic Drag Projectile,fisher,Fisher,0,2,0.0004201345312753483,True,5.822416247809885e-05,1,50.001164163989486,1.5
+dragprojectile,Quadratic Drag Projectile,fisher,Fisher,1,2,0.0004507257481647829,True,0.0004600588745397965,1,50.006468586978905,1.5
+dragprojectile,Quadratic Drag Projectile,fisher,Fisher,2,2,0.0005341456488811669,True,0.0007125742342373422,2,51.20556533818322,0.5
+dragprojectile,Quadratic Drag Projectile,fisher,Fisher,3,2,0.0003809983723473374,True,0.00031055024160143047,2,1.963760128270962,0.5
+dragprojectile,Quadratic Drag Projectile,fisher,Fisher,4,2,0.0008814975696526852,True,0.00016244971719361488,1,50.001931365063626,1.5
+dragprojectile,Quadratic Drag Projectile,fisher,Fisher,5,2,0.0005573864670098176,True,0.0007796790743898223,2,0.5635079632400478,0.5
+dragprojectile,Quadratic Drag Projectile,fisher,Fisher,6,2,0.0006196774445267802,True,0.000735922145164359,1,50.00120258638042,1.5
+dragprojectile,Quadratic Drag Projectile,fisher,Fisher,7,2,0.0004506786620350027,True,0.0003596258819540301,1,50.002063110736295,1.5
+dragprojectile,Quadratic Drag Projectile,fisher,Fisher,8,2,0.00048028147473461457,True,0.0009438935275130788,1,50.00136752373262,1.5
+dragprojectile,Quadratic Drag Projectile,fisher,Fisher,9,2,0.0004766371267390258,True,0.0005685501798710152,2,50.661107409155626,0.5
+dragprojectile,Quadratic Drag Projectile,fisher,Fisher,10,2,0.00035149294785304027,True,0.0004565754593595354,2,1.1385636143378535,0.5
+dragprojectile,Quadratic Drag Projectile,fisher,Fisher,11,2,0.00022976739686936758,True,5.27059810695947e-05,1,0.5106585971846569,1.5
+dragprojectile,Quadratic Drag Projectile,random,Random,0,2,0.008681849676666584,True,0.0008274754940452636,1,50.01133503701783,1.5
+dragprojectile,Quadratic Drag Projectile,random,Random,1,2,0.0009276989734321419,True,0.0001332327548654976,1,50.00142263770688,1.5
+dragprojectile,Quadratic Drag Projectile,random,Random,2,2,100.0,False,0.25566592191595233,3,200.0,0.0
+dragprojectile,Quadratic Drag Projectile,random,Random,3,2,0.8538008531855176,False,0.08933999529584087,3,3.1837397355164883,0.0
+dragprojectile,Quadratic Drag Projectile,random,Random,4,2,0.0005399164037867704,True,0.0004109184322146447,1,50.00079945391463,1.5
+dragprojectile,Quadratic Drag Projectile,random,Random,5,2,3.678945729386316,False,0.18710956241079538,3,102.24367835412792,0.0
+dragprojectile,Quadratic Drag Projectile,random,Random,6,2,1.097151668108901,False,0.04958866512316518,3,51.48346566461685,0.0
+dragprojectile,Quadratic Drag Projectile,random,Random,7,2,1.1782293847396867,False,0.0442557865286064,3,51.04150157476181,0.0
+dragprojectile,Quadratic Drag Projectile,random,Random,8,2,0.0008696048418632179,True,0.00024125775968513447,2,52.14387545120879,0.5
+dragprojectile,Quadratic Drag Projectile,random,Random,9,2,0.0019260161521031712,True,0.00021264883801533325,1,50.00290892151521,1.5
+dragprojectile,Quadratic Drag Projectile,random,Random,10,2,0.35703124131203834,False,0.15900001737688665,3,100.65849644497743,0.0
+dragprojectile,Quadratic Drag Projectile,random,Random,11,2,0.0017448878140862555,True,0.00016718912202800967,2,1.458154729465432,0.5
+dragprojectile,Quadratic Drag Projectile,tvq_full,TVQ+ full,0,2,0.0033808350422616417,True,0.0007681449781388749,2,150.00169041752113,0.5
+dragprojectile,Quadratic Drag Projectile,tvq_full,TVQ+ full,1,2,0.00030867244442371486,True,0.00040132630934795207,2,51.002524124539306,0.5
+dragprojectile,Quadratic Drag Projectile,tvq_full,TVQ+ full,2,2,0.0008135179312310508,True,0.000499100674368236,2,51.71153205009287,0.5
+dragprojectile,Quadratic Drag Projectile,tvq_full,TVQ+ full,3,2,0.2943459139320907,False,1.0643470281322556,3,2.6991128820851324,0.0
+dragprojectile,Quadratic Drag Projectile,tvq_full,TVQ+ full,4,2,0.0009533576113367683,True,0.00017504513297199648,2,51.96603334499021,0.5
+dragprojectile,Quadratic Drag Projectile,tvq_full,TVQ+ full,5,2,0.001063148970351009,True,6.692651558026415e-05,2,0.5893519116502227,0.5
+dragprojectile,Quadratic Drag Projectile,tvq_full,TVQ+ full,6,2,0.24061382293480127,False,0.6570454180604435,3,50.28599403642623,0.0
+dragprojectile,Quadratic Drag Projectile,tvq_full,TVQ+ full,7,2,0.0008579103906676685,True,0.000870478207850638,1,50.00118643072982,1.5
+dragprojectile,Quadratic Drag Projectile,tvq_full,TVQ+ full,8,2,0.0006408974077474463,True,0.0007012252409874376,2,50.122346537584065,0.5
+dragprojectile,Quadratic Drag Projectile,tvq_full,TVQ+ full,9,2,0.0001542243261311758,True,0.00026810422227321705,2,50.66450486282578,0.5
+dragprojectile,Quadratic Drag Projectile,tvq_full,TVQ+ full,10,2,0.0009704473917292674,True,0.0006716097342776375,1,0.48146920157123785,1.5
+dragprojectile,Quadratic Drag Projectile,tvq_full,TVQ+ full,11,2,0.0005098526118844841,True,0.0008553124861067805,2,1.9327337523599537,0.5
+dragprojectile,Quadratic Drag Projectile,wo_epig,TVQ+ w/o EPIG,0,2,0.0057322940077816145,True,0.0003604232861606374,2,150.00286614700389,0.5
+dragprojectile,Quadratic Drag Projectile,wo_epig,TVQ+ w/o EPIG,1,2,0.00030867244442371486,True,0.00040132630934795207,2,51.002524124539306,0.5
+dragprojectile,Quadratic Drag Projectile,wo_epig,TVQ+ w/o EPIG,2,2,0.0008135179312310508,True,0.000499100674368236,2,51.71153205009287,0.5
+dragprojectile,Quadratic Drag Projectile,wo_epig,TVQ+ w/o EPIG,3,2,0.2943459139320907,False,1.0643470281322556,3,2.6991128820851324,0.0
+dragprojectile,Quadratic Drag Projectile,wo_epig,TVQ+ w/o EPIG,4,2,0.0009533576113367683,True,0.00017504513297199648,2,51.96603334499021,0.5
+dragprojectile,Quadratic Drag Projectile,wo_epig,TVQ+ w/o EPIG,5,2,0.0015206492177901815,True,0.0002243386881727096,2,0.5895806617739423,0.5
+dragprojectile,Quadratic Drag Projectile,wo_epig,TVQ+ w/o EPIG,6,2,0.0010763508544271467,True,0.0004982233766190003,2,50.166225300386046,0.5
+dragprojectile,Quadratic Drag Projectile,wo_epig,TVQ+ w/o EPIG,7,2,0.0008579103906676685,True,0.000870478207850638,1,50.00118643072982,1.5
+dragprojectile,Quadratic Drag Projectile,wo_epig,TVQ+ w/o EPIG,8,2,0.0013009846525832594,True,0.0005932960157570695,2,50.122676581206484,0.5
+dragprojectile,Quadratic Drag Projectile,wo_epig,TVQ+ w/o EPIG,9,2,0.0005521634916011013,True,0.0001366016111299044,2,150.0002760817458,0.5
+dragprojectile,Quadratic Drag Projectile,wo_epig,TVQ+ w/o EPIG,10,2,0.00023834977617800108,True,0.0001223237945619155,1,0.4811031527634622,1.5
+dragprojectile,Quadratic Drag Projectile,wo_epig,TVQ+ w/o EPIG,11,2,0.17423363004344947,False,0.06497767262679242,3,2.0195956410757363,0.0
+dragprojectile,Quadratic Drag Projectile,wo_fisher,TVQ+ w/o Fisher,0,2,0.0057322940077816145,True,0.0003604232861606374,2,150.00286614700389,0.5
+dragprojectile,Quadratic Drag Projectile,wo_fisher,TVQ+ w/o Fisher,1,2,0.00030867244442371486,True,0.00040132630934795207,2,51.002524124539306,0.5
+dragprojectile,Quadratic Drag Projectile,wo_fisher,TVQ+ w/o Fisher,2,2,0.0008135179312310508,True,0.000499100674368236,2,51.71153205009287,0.5
+dragprojectile,Quadratic Drag Projectile,wo_fisher,TVQ+ w/o Fisher,3,2,0.2943459139320907,False,1.0643470281322556,3,2.6991128820851324,0.0
+dragprojectile,Quadratic Drag Projectile,wo_fisher,TVQ+ w/o Fisher,4,2,0.0009533576113367683,True,0.00017504513297199648,2,51.96603334499021,0.5
+dragprojectile,Quadratic Drag Projectile,wo_fisher,TVQ+ w/o Fisher,5,2,0.001063148970351009,True,6.692651558026415e-05,2,0.5893519116502227,0.5
+dragprojectile,Quadratic Drag Projectile,wo_fisher,TVQ+ w/o Fisher,6,2,0.24061382293480127,False,0.6570454180604435,3,50.28599403642623,0.0
+dragprojectile,Quadratic Drag Projectile,wo_fisher,TVQ+ w/o Fisher,7,2,0.0008579103906676685,True,0.000870478207850638,1,50.00118643072982,1.5
+dragprojectile,Quadratic Drag Projectile,wo_fisher,TVQ+ w/o Fisher,8,2,0.0006408974077474463,True,0.0007012252409874376,2,50.122346537584065,0.5
+dragprojectile,Quadratic Drag Projectile,wo_fisher,TVQ+ w/o Fisher,9,2,0.0001542243261311758,True,0.00026810422227321705,2,50.66450486282578,0.5
+dragprojectile,Quadratic Drag Projectile,wo_fisher,TVQ+ w/o Fisher,10,2,0.00023834977617800108,True,0.0001223237945619155,1,0.4811031527634622,1.5
+dragprojectile,Quadratic Drag Projectile,wo_fisher,TVQ+ w/o Fisher,11,2,0.17423363004344947,False,0.06497767262679242,3,2.0195956410757363,0.0
+dragprojectile,Quadratic Drag Projectile,wo_mdl,TVQ+ w/o MDL,0,2,0.0033808350422616417,True,0.0007681449781388749,2,150.00169041752113,0.5
+dragprojectile,Quadratic Drag Projectile,wo_mdl,TVQ+ w/o MDL,1,2,0.00030867244442371486,True,0.00040132630934795207,2,51.002524124539306,0.5
+dragprojectile,Quadratic Drag Projectile,wo_mdl,TVQ+ w/o MDL,2,2,0.0008135179312310508,True,0.000499100674368236,2,51.71153205009287,0.5
+dragprojectile,Quadratic Drag Projectile,wo_mdl,TVQ+ w/o MDL,3,2,0.2943459139320907,False,1.0643470281322556,3,2.6991128820851324,0.0
+dragprojectile,Quadratic Drag Projectile,wo_mdl,TVQ+ w/o MDL,4,2,0.0009533576113367683,True,0.00017504513297199648,2,51.96603334499021,0.5
+dragprojectile,Quadratic Drag Projectile,wo_mdl,TVQ+ w/o MDL,5,2,0.001063148970351009,True,6.692651558026415e-05,2,0.5893519116502227,0.5
+dragprojectile,Quadratic Drag Projectile,wo_mdl,TVQ+ w/o MDL,6,2,0.24061382293480127,False,0.6570454180604435,3,50.28599403642623,0.0
+dragprojectile,Quadratic Drag Projectile,wo_mdl,TVQ+ w/o MDL,7,2,0.0008579103906676685,True,0.000870478207850638,1,50.00118643072982,1.5
+dragprojectile,Quadratic Drag Projectile,wo_mdl,TVQ+ w/o MDL,8,2,0.0006408974077474463,True,0.0007012252409874376,2,50.122346537584065,0.5
+dragprojectile,Quadratic Drag Projectile,wo_mdl,TVQ+ w/o MDL,9,2,0.0001542243261311758,True,0.00026810422227321705,2,50.66450486282578,0.5
+dragprojectile,Quadratic Drag Projectile,wo_mdl,TVQ+ w/o MDL,10,2,0.0009704473917292674,True,0.0006716097342776375,1,0.48146920157123785,1.5
+dragprojectile,Quadratic Drag Projectile,wo_mdl,TVQ+ w/o MDL,11,2,0.0005098526118844841,True,0.0008553124861067805,2,1.9327337523599537,0.5
+dragprojectile,Quadratic Drag Projectile,wo_risk,TVQ+ w/o risk,0,2,0.0033808350422616417,True,0.0007681449781388749,2,150.00169041752113,0.5
+dragprojectile,Quadratic Drag Projectile,wo_risk,TVQ+ w/o risk,1,2,0.00041927423313581406,True,0.0003702705254983476,2,51.00257942543366,0.5
+dragprojectile,Quadratic Drag Projectile,wo_risk,TVQ+ w/o risk,2,2,0.0008135179312310508,True,0.000499100674368236,2,51.71153205009287,0.5
+dragprojectile,Quadratic Drag Projectile,wo_risk,TVQ+ w/o risk,3,2,0.2943459139320907,False,1.0643470281322556,3,2.6991128820851324,0.0
+dragprojectile,Quadratic Drag Projectile,wo_risk,TVQ+ w/o risk,4,2,0.0009533576113367683,True,0.00017504513297199648,2,51.96603334499021,0.5
+dragprojectile,Quadratic Drag Projectile,wo_risk,TVQ+ w/o risk,5,2,0.001063148970351009,True,6.692651558026415e-05,2,0.5893519116502227,0.5
+dragprojectile,Quadratic Drag Projectile,wo_risk,TVQ+ w/o risk,6,2,0.0008788645742987641,True,0.00021398276642288621,2,50.16612655724598,0.5
+dragprojectile,Quadratic Drag Projectile,wo_risk,TVQ+ w/o risk,7,2,0.0006678332675431998,True,0.000631477806157909,1,50.0010231582094,1.5
+dragprojectile,Quadratic Drag Projectile,wo_risk,TVQ+ w/o risk,8,2,0.0007759354504664939,True,0.0007009111913775927,1,50.001427741989076,1.5
+dragprojectile,Quadratic Drag Projectile,wo_risk,TVQ+ w/o risk,9,2,0.000178766468581688,True,0.00031374107675553474,2,50.66451713389701,0.5
+dragprojectile,Quadratic Drag Projectile,wo_risk,TVQ+ w/o risk,10,2,0.0007321443731085866,True,0.0004125790379278516,1,0.4813500500619275,1.5
+dragprojectile,Quadratic Drag Projectile,wo_risk,TVQ+ w/o risk,11,2,0.0005098526118844841,True,0.0008553124861067805,2,1.9327337523599537,0.5
+dragprojectile,Quadratic Drag Projectile,wo_support,TVQ+ w/o support,0,2,0.11212391747466466,False,0.09855969794090015,3,150.05606195873733,0.0
+dragprojectile,Quadratic Drag Projectile,wo_support,TVQ+ w/o support,1,2,0.0004254198668131076,True,0.00045167382059482276,2,50.87221447007413,0.5
+dragprojectile,Quadratic Drag Projectile,wo_support,TVQ+ w/o support,2,2,0.0003875873788472377,True,0.0006689758401955548,2,51.205492059048204,0.5
+dragprojectile,Quadratic Drag Projectile,wo_support,TVQ+ w/o support,3,2,0.2937987629822549,False,1.0632413815829242,3,2.100100198720305,0.0
+dragprojectile,Quadratic Drag Projectile,wo_support,TVQ+ w/o support,4,2,0.00119324390939725,True,0.00012954753751857556,2,51.96687042907773,0.5
+dragprojectile,Quadratic Drag Projectile,wo_support,TVQ+ w/o support,5,2,0.0006581698123143319,True,0.0008717666904312475,2,0.5938325004496068,0.5
+dragprojectile,Quadratic Drag Projectile,wo_support,TVQ+ w/o support,6,2,0.0005235129199594236,True,0.00014226960308710975,2,50.22809495839074,0.5
+dragprojectile,Quadratic Drag Projectile,wo_support,TVQ+ w/o support,7,2,0.0004465596970659936,True,0.000338415383486729,2,50.082124411716286,0.5
+dragprojectile,Quadratic Drag Projectile,wo_support,TVQ+ w/o support,8,2,0.0005023370289707108,True,0.001036685330766593,1,50.00083043849884,1.5
+dragprojectile,Quadratic Drag Projectile,wo_support,TVQ+ w/o support,9,2,0.0005190341198516435,True,0.0003812418606468359,2,50.66112860765218,0.5
+dragprojectile,Quadratic Drag Projectile,wo_support,TVQ+ w/o support,10,2,0.00039106018572440454,True,0.0005444234749264672,1,0.48080954731788017,1.5
+dragprojectile,Quadratic Drag Projectile,wo_support,TVQ+ w/o support,11,2,0.0004716096636915158,True,0.0004714994196330469,2,1.6545887634461893,0.5

@@ -1,0 +1,4 @@
+system,system_label,method,method_label,seed,budget,final_nrmse,final_support,final_coeff_error,first_support_t,auc_nrmse,auc_support
+duffing,Duffing oscillator,fisher,Fisher,0,4,0.003910511943576868,True,0.009153561660719872,1,50.019210513936784,3.5
+duffing,Duffing oscillator,random,Random,0,4,0.0017252607904241124,True,0.003870715692429943,2,150.0034736198793,2.5
+duffing,Duffing oscillator,tvq_full,TVQ+ full,0,4,0.0017717274367261813,True,0.0033585493013300045,1,50.00654480842228,3.5

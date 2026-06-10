@@ -1,0 +1,11 @@
+metric,value
+build_status,success
+lean_run_status,success
+selected_query,high_amplitude
+selected_score,3
+initial_candidates,linear|cubic|drag
+after_low_amplitude,linear|cubic|drag
+after_selected_query,cubic
+after_decay_probe,drag
+checked_theorems,low_amplitude_is_nondiscriminating|selected_query_identifies_cubic|decay_probe_identifies_drag|selected_score_dominates_all|selected_filter_not_larger|selected_admission_sound
+stdout_log,C:\adp_lab\lean_experiment_results\lean_experiment_stdout.txt

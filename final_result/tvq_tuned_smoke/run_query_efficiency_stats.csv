@@ -1,0 +1,2 @@
+system,system_label,method,method_label,seed,budget,final_nrmse,final_support,final_coeff_error,first_support_t,auc_nrmse,auc_support
+duffing,Duffing oscillator,tvq_tuned,TVQ+ tuned,0,4,0.0017732097401522108,True,0.0033200321536315993,1,50.00654554957399,3.5

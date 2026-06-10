@@ -1,0 +1,99 @@
+{
+  "args": {
+    "output": "final_result\\tvq_validation_forced",
+    "systems": [
+      "forcedduffing"
+    ],
+    "methods": [
+      "tvq_full",
+      "wo_epig",
+      "wo_fisher",
+      "wo_support",
+      "wo_mdl",
+      "wo_risk",
+      "fisher",
+      "random"
+    ],
+    "seeds": 12,
+    "n_candidates": 32,
+    "threshold": 0.07,
+    "support_ensemble": 6,
+    "max_equations_per_system": 3,
+    "overwrite": true
+  },
+  "systems": {
+    "forcedduffing": {
+      "label": "Forced Duffing",
+      "budget": 8,
+      "noise": 0.01
+    }
+  },
+  "methods": [
+    {
+      "name": "tvq_full",
+      "label": "TVQ+ full",
+      "policy": "tvq_custom",
+      "weight_overrides": null,
+      "use_sig": true
+    },
+    {
+      "name": "wo_epig",
+      "label": "TVQ+ w/o EPIG",
+      "policy": "tvq_custom",
+      "weight_overrides": {
+        "lambda_T": 0.0
+      },
+      "use_sig": true
+    },
+    {
+      "name": "wo_fisher",
+      "label": "TVQ+ w/o Fisher",
+      "policy": "tvq_custom",
+      "weight_overrides": {
+        "lambda_F": 0.0
+      },
+      "use_sig": true
+    },
+    {
+      "name": "wo_support",
+      "label": "TVQ+ w/o support",
+      "policy": "tvq_custom",
+      "weight_overrides": {
+        "lambda_S": 0.0
+      },
+      "use_sig": false
+    },
+    {
+      "name": "wo_mdl",
+      "label": "TVQ+ w/o MDL",
+      "policy": "tvq_custom",
+      "weight_overrides": {
+        "lambda_M": 0.0
+      },
+      "use_sig": true
+    },
+    {
+      "name": "wo_risk",
+      "label": "TVQ+ w/o risk",
+      "policy": "tvq_custom",
+      "weight_overrides": {
+        "lambda_U": 0.0
+      },
+      "use_sig": true
+    },
+    {
+      "name": "fisher",
+      "label": "Fisher",
+      "policy": "fisher",
+      "weight_overrides": null,
+      "use_sig": false
+    },
+    {
+      "name": "random",
+      "label": "Random",
+      "policy": "random",
+      "weight_overrides": null,
+      "use_sig": false
+    }
+  ]
+}

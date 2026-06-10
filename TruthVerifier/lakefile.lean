@@ -12,6 +12,7 @@ lean_lib «TruthVerifier» where
   roots := #[
     `TruthVerifier.Basic,
     `TruthVerifier.Convergence,
+    `TruthVerifier.Experiment,
     `TruthVerifier.TVQ,
     `TruthVerifier.Main
   ]

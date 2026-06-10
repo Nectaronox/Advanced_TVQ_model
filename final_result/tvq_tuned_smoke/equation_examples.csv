@@ -1,0 +1,3 @@
+system,system_label,method,method_label,seed,final_support_exact,final_rollout_nrmse,final_coeff_error,selected_queries,equation
+duffing,Duffing oscillator,tvq_tuned,TVQ+ tuned,0,True,0.0017732097401522108,0.0033200321536315993,"[[-2.576378860493298, 0.8250973496849443], [2.777285403589742, -0.18214443493436905], [-0.6610962044561695, -0.3486477010134985], [0.6040462493948737, 0.037268985267148114]]","dx/dt = 1*v
+dv/dt = - 1.004*x - 0.2006*v - 0.4978*x^3"

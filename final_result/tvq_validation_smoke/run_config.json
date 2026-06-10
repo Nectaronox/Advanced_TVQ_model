@@ -1,0 +1,49 @@
+{
+  "args": {
+    "output": "final_result\\tvq_validation_smoke",
+    "systems": [
+      "duffing"
+    ],
+    "methods": [
+      "tvq_full",
+      "random",
+      "fisher"
+    ],
+    "seeds": 1,
+    "n_candidates": 12,
+    "threshold": 0.07,
+    "support_ensemble": 3,
+    "max_equations_per_system": 3,
+    "overwrite": true
+  },
+  "systems": {
+    "duffing": {
+      "label": "Duffing oscillator",
+      "budget": 4,
+      "noise": 0.01
+    }
+  },
+  "methods": [
+    {
+      "name": "tvq_full",
+      "label": "TVQ+ full",
+      "policy": "tvq_custom",
+      "weight_overrides": null,
+      "use_sig": true
+    },
+    {
+      "name": "random",
+      "label": "Random",
+      "policy": "random",
+      "weight_overrides": null,
+      "use_sig": false
+    },
+    {
+      "name": "fisher",
+      "label": "Fisher",
+      "policy": "fisher",
+      "weight_overrides": null,
+      "use_sig": false
+    }
+  ]
+}

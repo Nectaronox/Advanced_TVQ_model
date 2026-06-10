@@ -1,0 +1,2 @@
+system_label,method_label,system,method,noise,budget,n_seeds,median_nrmse,mean_nrmse,support_rate,mean_f1,coeff_error,mean_terms
+Forced Duffing,TVQ+ tuned,forcedduffing,tvq_tuned,0.01,8,12,0.000996253959262923,0.0011143622623844766,0.75,0.955882352940549,0.0670256694237132,7.75

@@ -1,0 +1,2 @@
+system_label,method_label,system,method,n_seeds,median_final_nrmse,support_rate,median_first_support_t,mean_first_support_t,median_auc_nrmse,median_auc_support,mean_coeff_error
+Forced Duffing,TVQ+ tuned,forcedduffing,tvq_tuned,12,0.000996253959262923,0.75,4.0,4.25,50.15878004420689,3.75,0.0670256694237132

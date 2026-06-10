@@ -1,0 +1,12 @@
+[lake build]
+Build completed successfully.
+
+[LEAN_PATH=.lake\build\lib lean --run ExperimentMain.lean]
+Lean TVQ toy experiment
+selected_query=high_amplitude
+selected_score=3
+initial_candidates=linear|cubic|drag
+after_low_amplitude=linear|cubic|drag
+after_selected_query=cubic
+after_decay_probe=drag
+checked_theorems=low_amplitude_is_nondiscriminating|selected_query_identifies_cubic|decay_probe_identifies_drag|selected_score_dominates_all|selected_filter_not_larger|selected_admission_sound

@@ -1,0 +1,11 @@
+system,system_label,comparison,metric,direction,n_pairs,tvq_mean,baseline_mean,mean_improvement,median_improvement,paired_t_p,wilcoxon_p
+duffing,Duffing oscillator,tvq_full_vs_random,final_nrmse,lower,1,0.0017717274367261813,0.0017252607904241124,-4.6466646302068936e-05,-4.6466646302068936e-05,,
+duffing,Duffing oscillator,tvq_full_vs_random,auc_nrmse,lower,1,50.00654480842228,150.0034736198793,99.99692881145701,99.99692881145701,,
+duffing,Duffing oscillator,tvq_full_vs_random,first_support_t,lower,1,1.0,2.0,1.0,1.0,,
+duffing,Duffing oscillator,tvq_full_vs_random,auc_support,higher,1,3.5,2.5,-1.0,-1.0,,
+duffing,Duffing oscillator,tvq_full_vs_random,final_coeff_error,lower,1,0.0033585493013300045,0.003870715692429943,0.0005121663910999386,0.0005121663910999386,,
+duffing,Duffing oscillator,tvq_full_vs_fisher,final_nrmse,lower,1,0.0017717274367261813,0.003910511943576868,0.0021387845068506868,0.0021387845068506868,,
+duffing,Duffing oscillator,tvq_full_vs_fisher,auc_nrmse,lower,1,50.00654480842228,50.019210513936784,0.012665705514507408,0.012665705514507408,,
+duffing,Duffing oscillator,tvq_full_vs_fisher,first_support_t,lower,1,1.0,1.0,0.0,0.0,,
+duffing,Duffing oscillator,tvq_full_vs_fisher,auc_support,higher,1,3.5,3.5,0.0,0.0,,
+duffing,Duffing oscillator,tvq_full_vs_fisher,final_coeff_error,lower,1,0.0033585493013300045,0.009153561660719872,0.005795012359389867,0.005795012359389867,,

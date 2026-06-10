@@ -1,0 +1,13 @@
+system,system_label,method,method_label,seed,final_support_exact,final_rollout_nrmse,final_coeff_error,selected_queries,equation
+dragprojectile,Quadratic Drag Projectile,tvq_full,TVQ+ full,5,True,0.001063148970351009,6.692651558026415e-05,"[[0.0, 0.0, 20.28942093978022, 19.528202201950716], [0.0, 0.0, 62.167371470918624, 31.926270245838563]]","dpx/dt = 1*vx
+dpy/dt = 0.9999*vy
+dvx/dt = - 0.1198*|v|vx
+dvy/dt = - 9.811*1 - 0.1198*|v|vy"
+dragprojectile,Quadratic Drag Projectile,fisher,Fisher,11,True,0.00022976739686936758,5.27059810695947e-05,"[[0.0, 0.0, 59.666829600510376, 22.264006676854805], [0.0, 0.0, 43.2788586090518, 68.67190507192903]]","dpx/dt = 1*vx
+dpy/dt = 1*vy
+dvx/dt = - 0.12*|v|vx
+dvy/dt = - 9.81*1 - 0.12*|v|vy"
+dragprojectile,Quadratic Drag Projectile,random,Random,1,True,0.0009276989734321419,0.0001332327548654976,"[[0.0, 0.0, 50.36950432588224, 29.016165543250615], [0.0, 0.0, 1.984953127379091, 0.8727671622216041]]","dpx/dt = 1.001*vx
+dpy/dt = 1.001*vy
+dvx/dt = - 0.12*|v|vx
+dvy/dt = - 9.811*1 - 0.1201*|v|vy"

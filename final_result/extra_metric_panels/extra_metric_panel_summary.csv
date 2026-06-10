@@ -1,0 +1,481 @@
+metric,system_key,system_title,policy,t,value
+support_exact_rate,coupledduffing,Coupled Forced Duffing,fisher,0,0.0
+support_exact_rate,coupledduffing,Coupled Forced Duffing,fisher,1,0.0
+support_exact_rate,coupledduffing,Coupled Forced Duffing,fisher,2,0.0
+support_exact_rate,coupledduffing,Coupled Forced Duffing,fisher,3,0.16666666666666666
+support_exact_rate,coupledduffing,Coupled Forced Duffing,fisher,4,0.4166666666666667
+support_exact_rate,coupledduffing,Coupled Forced Duffing,fisher,5,0.75
+support_exact_rate,coupledduffing,Coupled Forced Duffing,fisher,6,1.0
+support_exact_rate,coupledduffing,Coupled Forced Duffing,random,0,0.0
+support_exact_rate,coupledduffing,Coupled Forced Duffing,random,1,0.0
+support_exact_rate,coupledduffing,Coupled Forced Duffing,random,2,0.0
+support_exact_rate,coupledduffing,Coupled Forced Duffing,random,3,0.08333333333333333
+support_exact_rate,coupledduffing,Coupled Forced Duffing,random,4,0.6666666666666666
+support_exact_rate,coupledduffing,Coupled Forced Duffing,random,5,0.8333333333333334
+support_exact_rate,coupledduffing,Coupled Forced Duffing,random,6,0.75
+support_exact_rate,coupledduffing,Coupled Forced Duffing,tvq_plus,0,0.0
+support_exact_rate,coupledduffing,Coupled Forced Duffing,tvq_plus,1,0.0
+support_exact_rate,coupledduffing,Coupled Forced Duffing,tvq_plus,2,0.0
+support_exact_rate,coupledduffing,Coupled Forced Duffing,tvq_plus,3,0.16666666666666666
+support_exact_rate,coupledduffing,Coupled Forced Duffing,tvq_plus,4,0.5
+support_exact_rate,coupledduffing,Coupled Forced Duffing,tvq_plus,5,0.8333333333333334
+support_exact_rate,coupledduffing,Coupled Forced Duffing,tvq_plus,6,1.0
+support_exact_rate,dragprojectile,Quadratic Drag Projectile,fisher,0,0.0
+support_exact_rate,dragprojectile,Quadratic Drag Projectile,fisher,1,0.4166666666666667
+support_exact_rate,dragprojectile,Quadratic Drag Projectile,fisher,2,0.8333333333333334
+support_exact_rate,dragprojectile,Quadratic Drag Projectile,random,0,0.0
+support_exact_rate,dragprojectile,Quadratic Drag Projectile,random,1,0.08333333333333333
+support_exact_rate,dragprojectile,Quadratic Drag Projectile,random,2,0.3333333333333333
+support_exact_rate,dragprojectile,Quadratic Drag Projectile,tvq_plus,0,0.0
+support_exact_rate,dragprojectile,Quadratic Drag Projectile,tvq_plus,1,0.25
+support_exact_rate,dragprojectile,Quadratic Drag Projectile,tvq_plus,2,1.0
+support_exact_rate,duffing,Duffing oscillator,fisher,0,0.0
+support_exact_rate,duffing,Duffing oscillator,fisher,1,0.5
+support_exact_rate,duffing,Duffing oscillator,fisher,2,1.0
+support_exact_rate,duffing,Duffing oscillator,fisher,3,1.0
+support_exact_rate,duffing,Duffing oscillator,fisher,4,1.0
+support_exact_rate,duffing,Duffing oscillator,random,0,0.0
+support_exact_rate,duffing,Duffing oscillator,random,1,0.3333333333333333
+support_exact_rate,duffing,Duffing oscillator,random,2,0.5833333333333334
+support_exact_rate,duffing,Duffing oscillator,random,3,0.75
+support_exact_rate,duffing,Duffing oscillator,random,4,1.0
+support_exact_rate,duffing,Duffing oscillator,tvq_plus,0,0.0
+support_exact_rate,duffing,Duffing oscillator,tvq_plus,1,0.5
+support_exact_rate,duffing,Duffing oscillator,tvq_plus,2,1.0
+support_exact_rate,duffing,Duffing oscillator,tvq_plus,3,1.0
+support_exact_rate,duffing,Duffing oscillator,tvq_plus,4,1.0
+support_exact_rate,forcedduffing,Forced Duffing,fisher,0,0.0
+support_exact_rate,forcedduffing,Forced Duffing,fisher,1,0.08333333333333333
+support_exact_rate,forcedduffing,Forced Duffing,fisher,2,0.25
+support_exact_rate,forcedduffing,Forced Duffing,fisher,3,0.3333333333333333
+support_exact_rate,forcedduffing,Forced Duffing,fisher,4,0.5
+support_exact_rate,forcedduffing,Forced Duffing,fisher,5,0.5833333333333334
+support_exact_rate,forcedduffing,Forced Duffing,fisher,6,0.6666666666666666
+support_exact_rate,forcedduffing,Forced Duffing,fisher,7,0.75
+support_exact_rate,forcedduffing,Forced Duffing,fisher,8,0.6666666666666666
+support_exact_rate,forcedduffing,Forced Duffing,random,0,0.0
+support_exact_rate,forcedduffing,Forced Duffing,random,1,0.16666666666666666
+support_exact_rate,forcedduffing,Forced Duffing,random,2,0.08333333333333333
+support_exact_rate,forcedduffing,Forced Duffing,random,3,0.16666666666666666
+support_exact_rate,forcedduffing,Forced Duffing,random,4,0.0
+support_exact_rate,forcedduffing,Forced Duffing,random,5,0.16666666666666666
+support_exact_rate,forcedduffing,Forced Duffing,random,6,0.25
+support_exact_rate,forcedduffing,Forced Duffing,random,7,0.3333333333333333
+support_exact_rate,forcedduffing,Forced Duffing,random,8,0.25
+support_exact_rate,forcedduffing,Forced Duffing,tvq_plus,0,0.0
+support_exact_rate,forcedduffing,Forced Duffing,tvq_plus,1,0.0
+support_exact_rate,forcedduffing,Forced Duffing,tvq_plus,2,0.25
+support_exact_rate,forcedduffing,Forced Duffing,tvq_plus,3,0.16666666666666666
+support_exact_rate,forcedduffing,Forced Duffing,tvq_plus,4,0.25
+support_exact_rate,forcedduffing,Forced Duffing,tvq_plus,5,0.4166666666666667
+support_exact_rate,forcedduffing,Forced Duffing,tvq_plus,6,0.5833333333333334
+support_exact_rate,forcedduffing,Forced Duffing,tvq_plus,7,0.6666666666666666
+support_exact_rate,forcedduffing,Forced Duffing,tvq_plus,8,0.75
+support_f1,coupledduffing,Coupled Forced Duffing,fisher,0,0.2258713943247749
+support_f1,coupledduffing,Coupled Forced Duffing,fisher,1,0.33922575118899795
+support_f1,coupledduffing,Coupled Forced Duffing,fisher,2,0.47034826185997364
+support_f1,coupledduffing,Coupled Forced Duffing,fisher,3,0.7029043337411766
+support_f1,coupledduffing,Coupled Forced Duffing,fisher,4,0.8876645309716036
+support_f1,coupledduffing,Coupled Forced Duffing,fisher,5,0.9624814608818957
+support_f1,coupledduffing,Coupled Forced Duffing,fisher,6,0.9999999999994288
+support_f1,coupledduffing,Coupled Forced Duffing,random,0,0.2258713943247749
+support_f1,coupledduffing,Coupled Forced Duffing,random,1,0.3457095871688343
+support_f1,coupledduffing,Coupled Forced Duffing,random,2,0.5389667090438263
+support_f1,coupledduffing,Coupled Forced Duffing,random,3,0.7550591515490369
+support_f1,coupledduffing,Coupled Forced Duffing,random,4,0.9396747769560645
+support_f1,coupledduffing,Coupled Forced Duffing,random,5,0.976262626262059
+support_f1,coupledduffing,Coupled Forced Duffing,random,6,0.9673835125442363
+support_f1,coupledduffing,Coupled Forced Duffing,tvq_plus,0,0.2258713943247749
+support_f1,coupledduffing,Coupled Forced Duffing,tvq_plus,1,0.357476956940193
+support_f1,coupledduffing,Coupled Forced Duffing,tvq_plus,2,0.49910349125911174
+support_f1,coupledduffing,Coupled Forced Duffing,tvq_plus,3,0.7706282937662142
+support_f1,coupledduffing,Coupled Forced Duffing,tvq_plus,4,0.9366116522360907
+support_f1,coupledduffing,Coupled Forced Duffing,tvq_plus,5,0.976262626262059
+support_f1,coupledduffing,Coupled Forced Duffing,tvq_plus,6,0.9999999999994288
+support_f1,dragprojectile,Quadratic Drag Projectile,fisher,0,0.349695547257598
+support_f1,dragprojectile,Quadratic Drag Projectile,fisher,1,0.7589133089126968
+support_f1,dragprojectile,Quadratic Drag Projectile,fisher,2,0.9322344322337566
+support_f1,dragprojectile,Quadratic Drag Projectile,random,0,0.349695547257598
+support_f1,dragprojectile,Quadratic Drag Projectile,random,1,0.5408450481974858
+support_f1,dragprojectile,Quadratic Drag Projectile,random,2,0.7604506604500348
+support_f1,dragprojectile,Quadratic Drag Projectile,tvq_plus,0,0.349695547257598
+support_f1,dragprojectile,Quadratic Drag Projectile,tvq_plus,1,0.7068070818064845
+support_f1,dragprojectile,Quadratic Drag Projectile,tvq_plus,2,0.9999999999993
+support_f1,duffing,Duffing oscillator,fisher,0,0.6081030081024931
+support_f1,duffing,Duffing oscillator,fisher,1,0.8624579124572271
+support_f1,duffing,Duffing oscillator,fisher,2,0.99999999999925
+support_f1,duffing,Duffing oscillator,fisher,3,0.99999999999925
+support_f1,duffing,Duffing oscillator,fisher,4,0.99999999999925
+support_f1,duffing,Duffing oscillator,random,0,0.6081030081024931
+support_f1,duffing,Duffing oscillator,random,1,0.7780677655671253
+support_f1,duffing,Duffing oscillator,random,2,0.9100362600355609
+support_f1,duffing,Duffing oscillator,random,3,0.9510582010574663
+support_f1,duffing,Duffing oscillator,random,4,0.99999999999925
+support_f1,duffing,Duffing oscillator,tvq_plus,0,0.6081030081024931
+support_f1,duffing,Duffing oscillator,tvq_plus,1,0.8822584822577993
+support_f1,duffing,Duffing oscillator,tvq_plus,2,0.99999999999925
+support_f1,duffing,Duffing oscillator,tvq_plus,3,0.99999999999925
+support_f1,duffing,Duffing oscillator,tvq_plus,4,0.99999999999925
+support_f1,forcedduffing,Forced Duffing,fisher,0,0.4747158542397325
+support_f1,forcedduffing,Forced Duffing,fisher,1,0.7717709082564187
+support_f1,forcedduffing,Forced Duffing,fisher,2,0.8367647058817703
+support_f1,forcedduffing,Forced Duffing,fisher,3,0.8617647058817605
+support_f1,forcedduffing,Forced Duffing,fisher,4,0.8839525283791735
+support_f1,forcedduffing,Forced Duffing,fisher,5,0.9161764705876227
+support_f1,forcedduffing,Forced Duffing,fisher,6,0.9411764705876129
+support_f1,forcedduffing,Forced Duffing,fisher,7,0.9455882352934949
+support_f1,forcedduffing,Forced Duffing,fisher,8,0.9454656862738857
+support_f1,forcedduffing,Forced Duffing,random,0,0.4747158542397325
+support_f1,forcedduffing,Forced Duffing,random,1,0.6649927849922699
+support_f1,forcedduffing,Forced Duffing,random,2,0.7667239995407736
+support_f1,forcedduffing,Forced Duffing,random,3,0.8350383631707726
+support_f1,forcedduffing,Forced Duffing,random,4,0.7823529411759079
+support_f1,forcedduffing,Forced Duffing,random,5,0.8117647058817802
+support_f1,forcedduffing,Forced Duffing,random,6,0.830759803920989
+support_f1,forcedduffing,Forced Duffing,random,7,0.8660539215680333
+support_f1,forcedduffing,Forced Duffing,random,8,0.8470588235288244
+support_f1,forcedduffing,Forced Duffing,tvq_plus,0,0.4747158542397325
+support_f1,forcedduffing,Forced Duffing,tvq_plus,1,0.7219320680211733
+support_f1,forcedduffing,Forced Duffing,tvq_plus,2,0.8264705882347162
+support_f1,forcedduffing,Forced Duffing,tvq_plus,3,0.8041560102296103
+support_f1,forcedduffing,Forced Duffing,tvq_plus,4,0.8291560102296005
+support_f1,forcedduffing,Forced Duffing,tvq_plus,5,0.8867647058817507
+support_f1,forcedduffing,Forced Duffing,tvq_plus,6,0.9356209150320591
+support_f1,forcedduffing,Forced Duffing,tvq_plus,7,0.9411764705876129
+support_f1,forcedduffing,Forced Duffing,tvq_plus,8,0.955882352940549
+support_precision,coupledduffing,Coupled Forced Duffing,fisher,0,0.13175830163584926
+support_precision,coupledduffing,Coupled Forced Duffing,fisher,1,0.2129043621039385
+support_precision,coupledduffing,Coupled Forced Duffing,fisher,2,0.3322464062199964
+support_precision,coupledduffing,Coupled Forced Duffing,fisher,3,0.5865266294548509
+support_precision,coupledduffing,Coupled Forced Duffing,fisher,4,0.8317166179336706
+support_precision,coupledduffing,Coupled Forced Duffing,fisher,5,0.9464052287581044
+support_precision,coupledduffing,Coupled Forced Duffing,fisher,6,0.9999999999999286
+support_precision,coupledduffing,Coupled Forced Duffing,random,0,0.13175830163584926
+support_precision,coupledduffing,Coupled Forced Duffing,random,1,0.22088006005645985
+support_precision,coupledduffing,Coupled Forced Duffing,random,2,0.3883752402250403
+support_precision,coupledduffing,Coupled Forced Duffing,random,3,0.640764055193002
+support_precision,coupledduffing,Coupled Forced Duffing,random,4,0.9024237472766287
+support_precision,coupledduffing,Coupled Forced Duffing,random,5,0.9624451754385296
+support_precision,coupledduffing,Coupled Forced Duffing,random,6,0.9500612745097383
+support_precision,coupledduffing,Coupled Forced Duffing,tvq_plus,0,0.13175830163584926
+support_precision,coupledduffing,Coupled Forced Duffing,tvq_plus,1,0.2260907627903388
+support_precision,coupledduffing,Coupled Forced Duffing,tvq_plus,2,0.3585468068621787
+support_precision,coupledduffing,Coupled Forced Duffing,tvq_plus,3,0.664635170441423
+support_precision,coupledduffing,Coupled Forced Duffing,tvq_plus,4,0.9062848092452747
+support_precision,coupledduffing,Coupled Forced Duffing,tvq_plus,5,0.9624451754385296
+support_precision,coupledduffing,Coupled Forced Duffing,tvq_plus,6,0.9999999999999286
+support_precision,dragprojectile,Quadratic Drag Projectile,fisher,0,0.23019621310060998
+support_precision,dragprojectile,Quadratic Drag Projectile,fisher,1,0.6883597883596729
+support_precision,dragprojectile,Quadratic Drag Projectile,fisher,2,0.912037037036861
+support_precision,dragprojectile,Quadratic Drag Projectile,random,0,0.23019621310060998
+support_precision,dragprojectile,Quadratic Drag Projectile,random,1,0.42686956289892225
+support_precision,dragprojectile,Quadratic Drag Projectile,random,2,0.7014880952379747
+support_precision,dragprojectile,Quadratic Drag Projectile,tvq_plus,0,0.23019621310060998
+support_precision,dragprojectile,Quadratic Drag Projectile,tvq_plus,1,0.6209114959113994
+support_precision,dragprojectile,Quadratic Drag Projectile,tvq_plus,2,0.9999999999998
+support_precision,duffing,Duffing oscillator,fisher,0,0.43903318903314004
+support_precision,duffing,Duffing oscillator,fisher,1,0.8031746031744266
+support_precision,duffing,Duffing oscillator,fisher,2,0.99999999999975
+support_precision,duffing,Duffing oscillator,fisher,3,0.99999999999975
+support_precision,duffing,Duffing oscillator,fisher,4,0.99999999999975
+support_precision,duffing,Duffing oscillator,random,0,0.43903318903314004
+support_precision,duffing,Duffing oscillator,random,1,0.6992845117843672
+support_precision,duffing,Duffing oscillator,random,2,0.8568783068781142
+support_precision,duffing,Duffing oscillator,random,3,0.9499999999997614
+support_precision,duffing,Duffing oscillator,random,4,0.99999999999975
+support_precision,duffing,Duffing oscillator,tvq_plus,0,0.43903318903314004
+support_precision,duffing,Duffing oscillator,tvq_plus,1,0.8152116402114631
+support_precision,duffing,Duffing oscillator,tvq_plus,2,0.99999999999975
+support_precision,duffing,Duffing oscillator,tvq_plus,3,0.99999999999975
+support_precision,duffing,Duffing oscillator,tvq_plus,4,0.99999999999975
+support_precision,forcedduffing,Forced Duffing,fisher,0,0.3187847961074608
+support_precision,forcedduffing,Forced Duffing,fisher,1,0.6455872830872199
+support_precision,forcedduffing,Forced Duffing,fisher,2,0.7346153846153035
+support_precision,forcedduffing,Forced Duffing,fisher,3,0.7730769230768336
+support_precision,forcedduffing,Forced Duffing,fisher,4,0.813354700854601
+support_precision,forcedduffing,Forced Duffing,fisher,5,0.8615384615383515
+support_precision,forcedduffing,Forced Duffing,fisher,6,0.8999999999998815
+support_precision,forcedduffing,Forced Duffing,fisher,7,0.9115384615383393
+support_precision,forcedduffing,Forced Duffing,fisher,8,0.9064814814813617
+support_precision,forcedduffing,Forced Duffing,random,0,0.3187847961074608
+support_precision,forcedduffing,Forced Duffing,random,1,0.5358525461466145
+support_precision,forcedduffing,Forced Duffing,random,2,0.6438422688422055
+support_precision,forcedduffing,Forced Duffing,random,3,0.7281249999999214
+support_precision,forcedduffing,Forced Duffing,random,4,0.6461538461537857
+support_precision,forcedduffing,Forced Duffing,random,5,0.6961538461537735
+support_precision,forcedduffing,Forced Duffing,random,6,0.7276353276352476
+support_precision,forcedduffing,Forced Duffing,random,7,0.7795584045583137
+support_precision,forcedduffing,Forced Duffing,random,8,0.7480769230768396
+support_precision,forcedduffing,Forced Duffing,tvq_plus,0,0.3187847961074608
+support_precision,forcedduffing,Forced Duffing,tvq_plus,1,0.5818643162392649
+support_precision,forcedduffing,Forced Duffing,tvq_plus,2,0.7211538461537675
+support_precision,forcedduffing,Forced Duffing,tvq_plus,3,0.6877403846153132
+support_precision,forcedduffing,Forced Duffing,tvq_plus,4,0.7262019230768432
+support_precision,forcedduffing,Forced Duffing,tvq_plus,5,0.8115384615383636
+support_precision,forcedduffing,Forced Duffing,tvq_plus,6,0.8895833333332176
+support_precision,forcedduffing,Forced Duffing,tvq_plus,7,0.8999999999998815
+support_precision,forcedduffing,Forced Duffing,tvq_plus,8,0.9249999999998755
+support_recall,coupledduffing,Coupled Forced Duffing,fisher,0,0.7916666666666101
+support_recall,coupledduffing,Coupled Forced Duffing,fisher,1,0.9166666666666012
+support_recall,coupledduffing,Coupled Forced Duffing,fisher,2,0.8869047619046985
+support_recall,coupledduffing,Coupled Forced Duffing,fisher,3,0.9523809523808843
+support_recall,coupledduffing,Coupled Forced Duffing,fisher,4,0.970238095238026
+support_recall,coupledduffing,Coupled Forced Duffing,fisher,5,0.982142857142787
+support_recall,coupledduffing,Coupled Forced Duffing,fisher,6,0.9999999999999286
+support_recall,coupledduffing,Coupled Forced Duffing,random,0,0.7916666666666101
+support_recall,coupledduffing,Coupled Forced Duffing,random,1,0.8630952380951764
+support_recall,coupledduffing,Coupled Forced Duffing,random,2,0.9345238095237427
+support_recall,coupledduffing,Coupled Forced Duffing,random,3,0.958333333333265
+support_recall,coupledduffing,Coupled Forced Duffing,random,4,0.994047619047548
+support_recall,coupledduffing,Coupled Forced Duffing,random,5,0.994047619047548
+support_recall,coupledduffing,Coupled Forced Duffing,random,6,0.9880952380951675
+support_recall,coupledduffing,Coupled Forced Duffing,tvq_plus,0,0.7916666666666101
+support_recall,coupledduffing,Coupled Forced Duffing,tvq_plus,1,0.9285714285713622
+support_recall,coupledduffing,Coupled Forced Duffing,tvq_plus,2,0.9166666666666012
+support_recall,coupledduffing,Coupled Forced Duffing,tvq_plus,3,0.9642857142856455
+support_recall,coupledduffing,Coupled Forced Duffing,tvq_plus,4,0.9761904761904064
+support_recall,coupledduffing,Coupled Forced Duffing,tvq_plus,5,0.994047619047548
+support_recall,coupledduffing,Coupled Forced Duffing,tvq_plus,6,0.9999999999999286
+support_recall,dragprojectile,Quadratic Drag Projectile,fisher,0,0.7833333333331766
+support_recall,dragprojectile,Quadratic Drag Projectile,fisher,1,0.8833333333331567
+support_recall,dragprojectile,Quadratic Drag Projectile,fisher,2,0.9666666666664733
+support_recall,dragprojectile,Quadratic Drag Projectile,random,0,0.7833333333331766
+support_recall,dragprojectile,Quadratic Drag Projectile,random,1,0.8166666666665033
+support_recall,dragprojectile,Quadratic Drag Projectile,random,2,0.84999999999983
+support_recall,dragprojectile,Quadratic Drag Projectile,tvq_plus,0,0.7833333333331766
+support_recall,dragprojectile,Quadratic Drag Projectile,tvq_plus,1,0.84999999999983
+support_recall,dragprojectile,Quadratic Drag Projectile,tvq_plus,2,0.9999999999998
+support_recall,duffing,Duffing oscillator,fisher,0,0.99999999999975
+support_recall,duffing,Duffing oscillator,fisher,1,0.9583333333330937
+support_recall,duffing,Duffing oscillator,fisher,2,0.99999999999975
+support_recall,duffing,Duffing oscillator,fisher,3,0.99999999999975
+support_recall,duffing,Duffing oscillator,fisher,4,0.99999999999975
+support_recall,duffing,Duffing oscillator,random,0,0.99999999999975
+support_recall,duffing,Duffing oscillator,random,1,0.9374999999997656
+support_recall,duffing,Duffing oscillator,random,2,0.99999999999975
+support_recall,duffing,Duffing oscillator,random,3,0.9583333333330937
+support_recall,duffing,Duffing oscillator,random,4,0.99999999999975
+support_recall,duffing,Duffing oscillator,tvq_plus,0,0.99999999999975
+support_recall,duffing,Duffing oscillator,tvq_plus,1,0.99999999999975
+support_recall,duffing,Duffing oscillator,tvq_plus,2,0.99999999999975
+support_recall,duffing,Duffing oscillator,tvq_plus,3,0.99999999999975
+support_recall,duffing,Duffing oscillator,tvq_plus,4,0.99999999999975
+support_recall,forcedduffing,Forced Duffing,fisher,0,0.9761904761903368
+support_recall,forcedduffing,Forced Duffing,fisher,1,0.988095238095097
+support_recall,forcedduffing,Forced Duffing,fisher,2,0.9999999999998573
+support_recall,forcedduffing,Forced Duffing,fisher,3,0.9999999999998573
+support_recall,forcedduffing,Forced Duffing,fisher,4,0.9999999999998573
+support_recall,forcedduffing,Forced Duffing,fisher,5,0.9999999999998573
+support_recall,forcedduffing,Forced Duffing,fisher,6,0.9999999999998573
+support_recall,forcedduffing,Forced Duffing,fisher,7,0.9999999999998573
+support_recall,forcedduffing,Forced Duffing,fisher,8,0.9999999999998573
+support_recall,forcedduffing,Forced Duffing,random,0,0.9761904761903368
+support_recall,forcedduffing,Forced Duffing,random,1,0.9404761904760561
+support_recall,forcedduffing,Forced Duffing,random,2,0.9642857142855766
+support_recall,forcedduffing,Forced Duffing,random,3,0.9999999999998573
+support_recall,forcedduffing,Forced Duffing,random,4,0.9999999999998573
+support_recall,forcedduffing,Forced Duffing,random,5,0.9999999999998573
+support_recall,forcedduffing,Forced Duffing,random,6,0.9999999999998573
+support_recall,forcedduffing,Forced Duffing,random,7,0.9999999999998573
+support_recall,forcedduffing,Forced Duffing,random,8,0.9999999999998573
+support_recall,forcedduffing,Forced Duffing,tvq_plus,0,0.9761904761903368
+support_recall,forcedduffing,Forced Duffing,tvq_plus,1,0.9642857142855766
+support_recall,forcedduffing,Forced Duffing,tvq_plus,2,0.9999999999998573
+support_recall,forcedduffing,Forced Duffing,tvq_plus,3,0.9999999999998573
+support_recall,forcedduffing,Forced Duffing,tvq_plus,4,0.9999999999998573
+support_recall,forcedduffing,Forced Duffing,tvq_plus,5,0.9999999999998573
+support_recall,forcedduffing,Forced Duffing,tvq_plus,6,0.9999999999998573
+support_recall,forcedduffing,Forced Duffing,tvq_plus,7,0.9999999999998573
+support_recall,forcedduffing,Forced Duffing,tvq_plus,8,0.9999999999998573
+n_active_terms,coupledduffing,Coupled Forced Duffing,fisher,0,84.16666666666667
+n_active_terms,coupledduffing,Coupled Forced Duffing,fisher,1,65.91666666666667
+n_active_terms,coupledduffing,Coupled Forced Duffing,fisher,2,41.583333333333336
+n_active_terms,coupledduffing,Coupled Forced Duffing,fisher,3,26.0
+n_active_terms,coupledduffing,Coupled Forced Duffing,fisher,4,17.083333333333332
+n_active_terms,coupledduffing,Coupled Forced Duffing,fisher,5,14.666666666666666
+n_active_terms,coupledduffing,Coupled Forced Duffing,fisher,6,14.0
+n_active_terms,coupledduffing,Coupled Forced Duffing,random,0,84.16666666666667
+n_active_terms,coupledduffing,Coupled Forced Duffing,random,1,60.25
+n_active_terms,coupledduffing,Coupled Forced Duffing,random,2,37.0
+n_active_terms,coupledduffing,Coupled Forced Duffing,random,3,22.583333333333332
+n_active_terms,coupledduffing,Coupled Forced Duffing,random,4,15.916666666666666
+n_active_terms,coupledduffing,Coupled Forced Duffing,random,5,14.583333333333334
+n_active_terms,coupledduffing,Coupled Forced Duffing,random,6,14.666666666666666
+n_active_terms,coupledduffing,Coupled Forced Duffing,tvq_plus,0,84.16666666666667
+n_active_terms,coupledduffing,Coupled Forced Duffing,tvq_plus,1,62.666666666666664
+n_active_terms,coupledduffing,Coupled Forced Duffing,tvq_plus,2,40.5
+n_active_terms,coupledduffing,Coupled Forced Duffing,tvq_plus,3,22.166666666666668
+n_active_terms,coupledduffing,Coupled Forced Duffing,tvq_plus,4,15.333333333333334
+n_active_terms,coupledduffing,Coupled Forced Duffing,tvq_plus,5,14.583333333333334
+n_active_terms,coupledduffing,Coupled Forced Duffing,tvq_plus,6,14.0
+n_active_terms,dragprojectile,Quadratic Drag Projectile,fisher,0,19.083333333333332
+n_active_terms,dragprojectile,Quadratic Drag Projectile,fisher,1,7.166666666666667
+n_active_terms,dragprojectile,Quadratic Drag Projectile,fisher,2,5.583333333333333
+n_active_terms,dragprojectile,Quadratic Drag Projectile,random,0,19.083333333333332
+n_active_terms,dragprojectile,Quadratic Drag Projectile,random,1,11.166666666666666
+n_active_terms,dragprojectile,Quadratic Drag Projectile,random,2,6.5
+n_active_terms,dragprojectile,Quadratic Drag Projectile,tvq_plus,0,19.083333333333332
+n_active_terms,dragprojectile,Quadratic Drag Projectile,tvq_plus,1,7.416666666666667
+n_active_terms,dragprojectile,Quadratic Drag Projectile,tvq_plus,2,5.0
+n_active_terms,duffing,Duffing oscillator,fisher,0,9.25
+n_active_terms,duffing,Duffing oscillator,fisher,1,5.083333333333333
+n_active_terms,duffing,Duffing oscillator,fisher,2,4.0
+n_active_terms,duffing,Duffing oscillator,fisher,3,4.0
+n_active_terms,duffing,Duffing oscillator,fisher,4,4.0
+n_active_terms,duffing,Duffing oscillator,random,0,9.25
+n_active_terms,duffing,Duffing oscillator,random,1,6.083333333333333
+n_active_terms,duffing,Duffing oscillator,random,2,5.0
+n_active_terms,duffing,Duffing oscillator,random,3,4.083333333333333
+n_active_terms,duffing,Duffing oscillator,random,4,4.0
+n_active_terms,duffing,Duffing oscillator,tvq_plus,0,9.25
+n_active_terms,duffing,Duffing oscillator,tvq_plus,1,5.333333333333333
+n_active_terms,duffing,Duffing oscillator,tvq_plus,2,4.0
+n_active_terms,duffing,Duffing oscillator,tvq_plus,3,4.0
+n_active_terms,duffing,Duffing oscillator,tvq_plus,4,4.0
+n_active_terms,forcedduffing,Forced Duffing,fisher,0,22.916666666666668
+n_active_terms,forcedduffing,Forced Duffing,fisher,1,11.333333333333334
+n_active_terms,forcedduffing,Forced Duffing,fisher,2,10.0
+n_active_terms,forcedduffing,Forced Duffing,fisher,3,9.5
+n_active_terms,forcedduffing,Forced Duffing,fisher,4,9.166666666666666
+n_active_terms,forcedduffing,Forced Duffing,fisher,5,8.5
+n_active_terms,forcedduffing,Forced Duffing,fisher,6,8.0
+n_active_terms,forcedduffing,Forced Duffing,fisher,7,8.0
+n_active_terms,forcedduffing,Forced Duffing,fisher,8,7.916666666666667
+n_active_terms,forcedduffing,Forced Duffing,random,0,22.916666666666668
+n_active_terms,forcedduffing,Forced Duffing,random,1,13.666666666666666
+n_active_terms,forcedduffing,Forced Duffing,random,2,10.833333333333334
+n_active_terms,forcedduffing,Forced Duffing,random,3,10.0
+n_active_terms,forcedduffing,Forced Duffing,random,4,11.0
+n_active_terms,forcedduffing,Forced Duffing,random,5,10.5
+n_active_terms,forcedduffing,Forced Duffing,random,6,10.166666666666666
+n_active_terms,forcedduffing,Forced Duffing,random,7,9.416666666666666
+n_active_terms,forcedduffing,Forced Duffing,random,8,9.75
+n_active_terms,forcedduffing,Forced Duffing,tvq_plus,0,22.916666666666668
+n_active_terms,forcedduffing,Forced Duffing,tvq_plus,1,11.916666666666666
+n_active_terms,forcedduffing,Forced Duffing,tvq_plus,2,10.25
+n_active_terms,forcedduffing,Forced Duffing,tvq_plus,3,10.75
+n_active_terms,forcedduffing,Forced Duffing,tvq_plus,4,10.25
+n_active_terms,forcedduffing,Forced Duffing,tvq_plus,5,9.0
+n_active_terms,forcedduffing,Forced Duffing,tvq_plus,6,8.083333333333334
+n_active_terms,forcedduffing,Forced Duffing,tvq_plus,7,8.0
+n_active_terms,forcedduffing,Forced Duffing,tvq_plus,8,7.75
+q_norm,coupledduffing,Coupled Forced Duffing,fisher,0,1.3477157828276338
+q_norm,coupledduffing,Coupled Forced Duffing,fisher,1,1.3702767392584658
+q_norm,coupledduffing,Coupled Forced Duffing,fisher,2,1.8685016377336388
+q_norm,coupledduffing,Coupled Forced Duffing,fisher,3,2.5190167587594137
+q_norm,coupledduffing,Coupled Forced Duffing,fisher,4,3.045549821816275
+q_norm,coupledduffing,Coupled Forced Duffing,fisher,5,3.084236543499825
+q_norm,coupledduffing,Coupled Forced Duffing,random,0,1.59708596689031
+q_norm,coupledduffing,Coupled Forced Duffing,random,1,1.48596812180587
+q_norm,coupledduffing,Coupled Forced Duffing,random,2,1.9479863294925792
+q_norm,coupledduffing,Coupled Forced Duffing,random,3,1.614479165381912
+q_norm,coupledduffing,Coupled Forced Duffing,random,4,1.6931943371937972
+q_norm,coupledduffing,Coupled Forced Duffing,random,5,1.0917597601817752
+q_norm,coupledduffing,Coupled Forced Duffing,tvq_plus,0,1.545663158584924
+q_norm,coupledduffing,Coupled Forced Duffing,tvq_plus,1,1.3568366885094247
+q_norm,coupledduffing,Coupled Forced Duffing,tvq_plus,2,1.5703348105629384
+q_norm,coupledduffing,Coupled Forced Duffing,tvq_plus,3,2.6182190191599526
+q_norm,coupledduffing,Coupled Forced Duffing,tvq_plus,4,2.778825513251622
+q_norm,coupledduffing,Coupled Forced Duffing,tvq_plus,5,2.848161548550042
+q_norm,dragprojectile,Quadratic Drag Projectile,fisher,0,40.26623334625142
+q_norm,dragprojectile,Quadratic Drag Projectile,fisher,1,73.61294783932411
+q_norm,dragprojectile,Quadratic Drag Projectile,random,0,7.468234322490499
+q_norm,dragprojectile,Quadratic Drag Projectile,random,1,8.488919114293594
+q_norm,dragprojectile,Quadratic Drag Projectile,tvq_plus,0,19.508761972455087
+q_norm,dragprojectile,Quadratic Drag Projectile,tvq_plus,1,35.28723271671634
+q_norm,duffing,Duffing oscillator,fisher,0,1.6083891036924358
+q_norm,duffing,Duffing oscillator,fisher,1,2.4925796901110204
+q_norm,duffing,Duffing oscillator,fisher,2,2.606639389780421
+q_norm,duffing,Duffing oscillator,fisher,3,2.4386330416813204
+q_norm,duffing,Duffing oscillator,random,0,0.7237788572341098
+q_norm,duffing,Duffing oscillator,random,1,0.910204370629904
+q_norm,duffing,Duffing oscillator,random,2,0.6677246882824038
+q_norm,duffing,Duffing oscillator,random,3,0.935628054241379
+q_norm,duffing,Duffing oscillator,tvq_plus,0,1.1928945416774372
+q_norm,duffing,Duffing oscillator,tvq_plus,1,2.220582599594785
+q_norm,duffing,Duffing oscillator,tvq_plus,2,2.327708039849096
+q_norm,duffing,Duffing oscillator,tvq_plus,3,2.2035973828527533
+q_norm,forcedduffing,Forced Duffing,fisher,0,1.240138141493509
+q_norm,forcedduffing,Forced Duffing,fisher,1,2.6794064213615036
+q_norm,forcedduffing,Forced Duffing,fisher,2,2.6629929166774327
+q_norm,forcedduffing,Forced Duffing,fisher,3,2.7048969911348038
+q_norm,forcedduffing,Forced Duffing,fisher,4,2.5747811089422563
+q_norm,forcedduffing,Forced Duffing,fisher,5,2.4119154002105234
+q_norm,forcedduffing,Forced Duffing,fisher,6,2.5264226074454057
+q_norm,forcedduffing,Forced Duffing,fisher,7,2.454110695797509
+q_norm,forcedduffing,Forced Duffing,random,0,1.635869807153571
+q_norm,forcedduffing,Forced Duffing,random,1,1.2814657509293157
+q_norm,forcedduffing,Forced Duffing,random,2,1.130919443943087
+q_norm,forcedduffing,Forced Duffing,random,3,1.2461673981392563
+q_norm,forcedduffing,Forced Duffing,random,4,1.1542881737876194
+q_norm,forcedduffing,Forced Duffing,random,5,1.3078408007834355
+q_norm,forcedduffing,Forced Duffing,random,6,1.3327030027246216
+q_norm,forcedduffing,Forced Duffing,random,7,1.4122257458426735
+q_norm,forcedduffing,Forced Duffing,tvq_plus,0,1.1849411187640555
+q_norm,forcedduffing,Forced Duffing,tvq_plus,1,2.289141045074719
+q_norm,forcedduffing,Forced Duffing,tvq_plus,2,2.59399577293943
+q_norm,forcedduffing,Forced Duffing,tvq_plus,3,2.5323544052718234
+q_norm,forcedduffing,Forced Duffing,tvq_plus,4,2.425906545070112
+q_norm,forcedduffing,Forced Duffing,tvq_plus,5,2.4212488464458084
+q_norm,forcedduffing,Forced Duffing,tvq_plus,6,2.656358700939174
+q_norm,forcedduffing,Forced Duffing,tvq_plus,7,2.2374355770016003
+select_time,coupledduffing,Coupled Forced Duffing,fisher,0,0.18592886130015052
+select_time,coupledduffing,Coupled Forced Duffing,fisher,1,0.24468992153803504
+select_time,coupledduffing,Coupled Forced Duffing,fisher,2,0.28547177712122596
+select_time,coupledduffing,Coupled Forced Duffing,fisher,3,0.2994422316551208
+select_time,coupledduffing,Coupled Forced Duffing,fisher,4,0.30059566100438434
+select_time,coupledduffing,Coupled Forced Duffing,fisher,5,0.30355976025263465
+select_time,coupledduffing,Coupled Forced Duffing,random,0,8.503595987955729e-06
+select_time,coupledduffing,Coupled Forced Duffing,random,1,9.338061014811197e-06
+select_time,coupledduffing,Coupled Forced Duffing,random,2,8.443991343180338e-06
+select_time,coupledduffing,Coupled Forced Duffing,random,3,1.0112921396891275e-05
+select_time,coupledduffing,Coupled Forced Duffing,random,4,1.241763432820638e-05
+select_time,coupledduffing,Coupled Forced Duffing,random,5,9.338061014811197e-06
+select_time,coupledduffing,Coupled Forced Duffing,tvq_plus,0,0.7925581137339274
+select_time,coupledduffing,Coupled Forced Duffing,tvq_plus,1,0.9068890611330668
+select_time,coupledduffing,Coupled Forced Duffing,tvq_plus,2,0.9429459174474081
+select_time,coupledduffing,Coupled Forced Duffing,tvq_plus,3,0.9555781682332357
+select_time,coupledduffing,Coupled Forced Duffing,tvq_plus,4,0.9513408740361532
+select_time,coupledduffing,Coupled Forced Duffing,tvq_plus,5,1.0029631853103638
+select_time,dragprojectile,Quadratic Drag Projectile,fisher,0,0.08608541886011756
+select_time,dragprojectile,Quadratic Drag Projectile,fisher,1,0.10106819868087764
+select_time,dragprojectile,Quadratic Drag Projectile,random,0,1.3013680775960287e-05
+select_time,dragprojectile,Quadratic Drag Projectile,random,1,9.278456370035807e-06
+select_time,dragprojectile,Quadratic Drag Projectile,tvq_plus,0,0.4756696820259094
+select_time,dragprojectile,Quadratic Drag Projectile,tvq_plus,1,0.4986848036448161
+select_time,duffing,Duffing oscillator,fisher,0,0.017585337162017784
+select_time,duffing,Duffing oscillator,fisher,1,0.02127508322397863
+select_time,duffing,Duffing oscillator,fisher,2,0.020707428455352724
+select_time,duffing,Duffing oscillator,fisher,3,0.01966824134190874
+select_time,duffing,Duffing oscillator,random,0,8.463859558105469e-06
+select_time,duffing,Duffing oscillator,random,1,8.443991343180338e-06
+select_time,duffing,Duffing oscillator,random,2,6.854534149169922e-06
+select_time,duffing,Duffing oscillator,random,3,8.364518483479818e-06
+select_time,duffing,Duffing oscillator,tvq_plus,0,0.07804828882217403
+select_time,duffing,Duffing oscillator,tvq_plus,1,0.08892575899759923
+select_time,duffing,Duffing oscillator,tvq_plus,2,0.08677011728286739
+select_time,duffing,Duffing oscillator,tvq_plus,3,0.08663088083267206
+select_time,forcedduffing,Forced Duffing,fisher,0,0.211430549621582
+select_time,forcedduffing,Forced Duffing,fisher,1,0.25345297654469806
+select_time,forcedduffing,Forced Duffing,fisher,2,0.2632236083348592
+select_time,forcedduffing,Forced Duffing,fisher,3,0.25548406442006427
+select_time,forcedduffing,Forced Duffing,fisher,4,0.25823193788528437
+select_time,forcedduffing,Forced Duffing,fisher,5,0.2504861354827881
+select_time,forcedduffing,Forced Duffing,fisher,6,0.24718197186787919
+select_time,forcedduffing,Forced Duffing,fisher,7,0.24858615795771277
+select_time,forcedduffing,Forced Duffing,random,0,7.152557373046875e-06
+select_time,forcedduffing,Forced Duffing,random,1,6.890296936035156e-05
+select_time,forcedduffing,Forced Duffing,random,2,8.145968119303385e-06
+select_time,forcedduffing,Forced Duffing,random,3,8.702278137207031e-06
+select_time,forcedduffing,Forced Duffing,random,4,8.225440979003906e-06
+select_time,forcedduffing,Forced Duffing,random,5,9.55661137898763e-06
+select_time,forcedduffing,Forced Duffing,random,6,1.134475072224935e-05
+select_time,forcedduffing,Forced Duffing,random,7,8.225440979003906e-06
+select_time,forcedduffing,Forced Duffing,tvq_plus,0,0.5821610490481058
+select_time,forcedduffing,Forced Duffing,tvq_plus,1,0.6407514015833536
+select_time,forcedduffing,Forced Duffing,tvq_plus,2,0.723177413145701
+select_time,forcedduffing,Forced Duffing,tvq_plus,3,0.7367591261863708
+select_time,forcedduffing,Forced Duffing,tvq_plus,4,0.8115005294481913
+select_time,forcedduffing,Forced Duffing,tvq_plus,5,0.8126393556594849
+select_time,forcedduffing,Forced Duffing,tvq_plus,6,0.850921094417572
+select_time,forcedduffing,Forced Duffing,tvq_plus,7,0.8225433826446533

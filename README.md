@@ -86,6 +86,8 @@ SINDy는 후보 함수 라이브러리에서 sparse coefficient를 찾는다. TV
 
 - `TruthVerifier/Basic.lean`: sound verifier와 knowledge update
 - `TruthVerifier/Convergence.lean`: finite hypothesis filtering skeleton
+- `TruthVerifier/Experiment.lean`: toy finite-law filtering experiment
+- `TruthVerifier/ExperimentMain.lean`: Lean 실험 요약 출력 진입점
 - `TruthVerifier/TVQ.lean`: TVQ selection이 soundness update와 분리되어 있음을 표현
 
 검증:
@@ -96,6 +98,14 @@ lake build
 ```
 
 Lean은 "TVQ가 항상 가장 빠르다"를 증명하지 않는다. Lean이 확인하는 것은 "검증기를 통과한 것만 지식에 넣으면 soundness가 보존된다"는 구조다.
+
+Lean 실험 실행:
+
+```powershell
+.\.venv\Scripts\python.exe run_lean_experiment.py --output lean_experiment_results
+```
+
+이 실험은 작은 후보 법칙 집합 `[linear, cubic, drag]`에서 query별 verified observation이 어떤 후보를 남기는지 Lean으로 확인한다. toy TVQ 점수가 가장 높은 `high_amplitude` query는 cubic 후보만 남기며, 결과는 `lean_experiment_results/lean_experiment_summary.csv`와 `lean_experiment_results/lean_experiment_stdout.txt`에 저장된다.
 
 ## 5. Minor AI 훈련 코드
 

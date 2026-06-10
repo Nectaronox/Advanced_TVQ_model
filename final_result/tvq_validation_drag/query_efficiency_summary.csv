@@ -1,0 +1,9 @@
+system_label,method_label,system,method,n_seeds,median_final_nrmse,support_rate,median_first_support_t,mean_first_support_t,median_auc_nrmse,median_auc_support,mean_coeff_error
+Quadratic Drag Projectile,Fisher,dragprojectile,fisher,12,0.00046368143745190437,1.0,1.0,1.4166666666666667,50.00128505505652,1.5,0.0004667341232809765
+Quadratic Drag Projectile,TVQ+ w/o risk,dragprojectile,wo_risk,12,0.0007947266908487723,0.9166666666666666,2.0,1.8333333333333333,50.08377714961753,0.5,0.08911287669363016
+Quadratic Drag Projectile,TVQ+ w/o EPIG,dragprojectile,wo_epig,12,0.0010148542328819576,0.8333333333333334,2.0,2.0,50.14445094079626,0.5,0.094433821487999
+Quadratic Drag Projectile,TVQ+ w/o support,dragprojectile,wo_support,12,0.0005106855744111771,0.8333333333333334,2.0,2.0,50.15510968505352,0.5,0.0972364648737593
+Quadratic Drag Projectile,TVQ+ full,dragprojectile,tvq_full,12,0.0009056340010022184,0.8333333333333334,2.0,2.0,50.20417028700515,0.5,0.1438891433078835
+Quadratic Drag Projectile,TVQ+ w/o Fisher,dragprojectile,wo_fisher,12,0.0009056340010022184,0.75,2.0,2.0833333333333335,50.20417028700515,0.5,0.1491529226836328
+Quadratic Drag Projectile,TVQ+ w/o MDL,dragprojectile,wo_mdl,12,0.0009056340010022184,0.8333333333333334,2.0,2.0,50.20417028700515,0.5,0.1438891433078835
+Quadratic Drag Projectile,Random,dragprojectile,random,12,0.18285654549435246,0.5,2.5,2.1666666666666665,50.52641830588982,0.25,0.06557938925434172

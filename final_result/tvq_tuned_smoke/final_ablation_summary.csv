@@ -1,0 +1,2 @@
+system_label,method_label,system,method,noise,budget,n_seeds,median_nrmse,mean_nrmse,support_rate,mean_f1,coeff_error,mean_terms
+Duffing oscillator,TVQ+ tuned,duffing,tvq_tuned,0.01,4,1,0.0017732097401522108,0.0017732097401522108,1.0,0.9999999999992499,0.0033200321536315993,4.0

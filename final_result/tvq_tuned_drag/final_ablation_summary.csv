@@ -1,0 +1,2 @@
+system_label,method_label,system,method,noise,budget,n_seeds,median_nrmse,mean_nrmse,support_rate,mean_f1,coeff_error,mean_terms
+Quadratic Drag Projectile,TVQ+ tuned,dragprojectile,tvq_tuned,0.05,2,12,0.0007955301481722625,0.025364625912785335,0.9166666666666666,0.9679487179480288,0.08908454432178842,5.25

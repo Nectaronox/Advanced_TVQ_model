@@ -1,0 +1,13 @@
+system,system_label,method,method_label,seed,budget,final_nrmse,final_support,final_coeff_error,first_support_t,auc_nrmse,auc_support
+dragprojectile,Quadratic Drag Projectile,tvq_tuned,TVQ+ tuned,0,2,0.0033808350422616417,True,0.0007681449781388749,2,150.00169041752113,0.5
+dragprojectile,Quadratic Drag Projectile,tvq_tuned,TVQ+ tuned,1,2,0.00041927423313581406,True,0.0003702705254983476,2,51.00257942543366,0.5
+dragprojectile,Quadratic Drag Projectile,tvq_tuned,TVQ+ tuned,2,2,0.0008151248458780309,True,0.0004881460596489454,2,51.711532853550196,0.5
+dragprojectile,Quadratic Drag Projectile,tvq_tuned,TVQ+ tuned,3,2,0.2943459139320907,False,1.0643470281322556,3,2.6991128820851324,0.0
+dragprojectile,Quadratic Drag Projectile,tvq_tuned,TVQ+ tuned,4,2,0.0009533576113367683,True,0.00017504513297199648,2,51.96603334499021,0.5
+dragprojectile,Quadratic Drag Projectile,tvq_tuned,TVQ+ tuned,5,2,0.001063148970351009,True,6.692651558026415e-05,2,0.5893519116502227,0.5
+dragprojectile,Quadratic Drag Projectile,tvq_tuned,TVQ+ tuned,6,2,0.0008788645742987641,True,0.00021398276642288621,2,50.16612655724598,0.5
+dragprojectile,Quadratic Drag Projectile,tvq_tuned,TVQ+ tuned,7,2,0.0006678332675431998,True,0.000631477806157909,1,50.0010231582094,1.5
+dragprojectile,Quadratic Drag Projectile,tvq_tuned,TVQ+ tuned,8,2,0.0007759354504664939,True,0.0007009111913775927,1,50.001427741989076,1.5
+dragprojectile,Quadratic Drag Projectile,tvq_tuned,TVQ+ tuned,9,2,0.000178766468581688,True,0.00031374107675553474,2,50.66451713389701,0.5
+dragprojectile,Quadratic Drag Projectile,tvq_tuned,TVQ+ tuned,10,2,0.0003866039455954606,True,8.354519054629917e-05,1,0.48068628024354326,1.5
+dragprojectile,Quadratic Drag Projectile,tvq_tuned,TVQ+ tuned,11,2,0.0005098526118844841,True,0.0008553124861067805,2,1.9327337523599537,0.5

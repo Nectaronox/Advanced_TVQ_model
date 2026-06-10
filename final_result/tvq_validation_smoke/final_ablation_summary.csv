@@ -1,0 +1,4 @@
+system_label,method_label,system,method,noise,budget,n_seeds,median_nrmse,mean_nrmse,support_rate,mean_f1,coeff_error,mean_terms
+Duffing oscillator,Random,duffing,random,0.01,4,1,0.0017252607904241124,0.0017252607904241124,1.0,0.9999999999992499,0.003870715692429943,4.0
+Duffing oscillator,TVQ+ full,duffing,tvq_full,0.01,4,1,0.0017717274367261813,0.0017717274367261813,1.0,0.9999999999992499,0.0033585493013300045,4.0
+Duffing oscillator,Fisher,duffing,fisher,0.01,4,1,0.003910511943576868,0.003910511943576868,1.0,0.9999999999992499,0.009153561660719872,4.0

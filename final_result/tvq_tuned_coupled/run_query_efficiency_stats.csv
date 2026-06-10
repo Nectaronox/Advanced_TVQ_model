@@ -1,0 +1,13 @@
+system,system_label,method,method_label,seed,budget,final_nrmse,final_support,final_coeff_error,first_support_t,auc_nrmse,auc_support
+coupledduffing,Coupled Forced Duffing,tvq_tuned,TVQ+ tuned,0,6,0.0011368451073289953,True,0.002382463090707799,3,150.18618599440128,3.5
+coupledduffing,Coupled Forced Duffing,tvq_tuned,TVQ+ tuned,1,6,0.003804490258040027,True,0.002245079463666349,6,350.0102062440649,0.5
+coupledduffing,Coupled Forced Duffing,tvq_tuned,TVQ+ tuned,2,6,0.001995962521775822,True,0.0014203773613582975,3,150.05206777582703,3.5
+coupledduffing,Coupled Forced Duffing,tvq_tuned,TVQ+ tuned,3,6,0.001369719807876102,True,0.002987488017272564,2,150.0061188985275,4.5
+coupledduffing,Coupled Forced Duffing,tvq_tuned,TVQ+ tuned,4,6,0.0013303293835716763,True,0.0018987346696636596,5,250.07349230350863,1.5
+coupledduffing,Coupled Forced Duffing,tvq_tuned,TVQ+ tuned,5,6,0.0024682229863785443,True,0.0025540196504401707,4,250.01200974404753,2.5
+coupledduffing,Coupled Forced Duffing,tvq_tuned,TVQ+ tuned,6,6,0.0011287612506970426,True,0.0030401434938035084,4,250.42617217277194,2.5
+coupledduffing,Coupled Forced Duffing,tvq_tuned,TVQ+ tuned,7,6,0.0018495096397021275,True,0.0020292644090509357,4,150.85168458788075,2.5
+coupledduffing,Coupled Forced Duffing,tvq_tuned,TVQ+ tuned,8,6,0.0024535728723987277,True,0.002256173309710142,4,251.4125515763374,2.5
+coupledduffing,Coupled Forced Duffing,tvq_tuned,TVQ+ tuned,9,6,0.0007535297759883539,True,0.0009631700795357221,3,150.06699628961027,3.5
+coupledduffing,Coupled Forced Duffing,tvq_tuned,TVQ+ tuned,10,6,0.0018446959971356507,True,0.0031993695744948003,2,50.152608575442436,4.5
+coupledduffing,Coupled Forced Duffing,tvq_tuned,TVQ+ tuned,11,6,0.002106854610122075,True,0.0025192096425369964,3,50.64411785912737,3.5

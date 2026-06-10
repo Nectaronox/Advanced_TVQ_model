@@ -1,0 +1,40 @@
+{
+  "args": {
+    "output": "final_result\\tvq_tuned_coupled",
+    "systems": [
+      "coupledduffing"
+    ],
+    "methods": [
+      "tvq_tuned"
+    ],
+    "seeds": 12,
+    "n_candidates": 32,
+    "threshold": 0.07,
+    "support_ensemble": 6,
+    "max_equations_per_system": 3,
+    "overwrite": true
+  },
+  "systems": {
+    "coupledduffing": {
+      "label": "Coupled Forced Duffing",
+      "budget": 6,
+      "noise": 0.01
+    }
+  },
+  "methods": [
+    {
+      "name": "tvq_tuned",
+      "label": "TVQ+ tuned",
+      "policy": "tvq_custom",
+      "weight_overrides": {
+        "lambda_T": 0.38,
+        "lambda_F": 0.36,
+        "lambda_S": 0.2,
+        "lambda_M": 0.03,
+        "lambda_C": 0.02,
+        "lambda_U": 0.01
+      },
+      "use_sig": true
+    }
+  ]
+}

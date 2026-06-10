@@ -1,0 +1,433 @@
+system,system_label,method,method_label,seed,budget,final_nrmse,final_support,final_coeff_error,first_support_t,auc_nrmse,auc_support
+coupledduffing,Coupled Forced Duffing,fisher,Fisher,0,6,0.0011502780998279,True,0.0015655651275145,5,350.12545936330133,1.5
+coupledduffing,Coupled Forced Duffing,fisher,Fisher,1,6,0.0026345743264512,True,0.002480141345406,6,351.1649835106021,0.5
+coupledduffing,Coupled Forced Duffing,fisher,Fisher,2,6,0.0008379478741029,True,0.0024383740077603,4,252.57551573288808,2.5
+coupledduffing,Coupled Forced Duffing,fisher,Fisher,3,6,0.0013110835828798,True,0.0018011311036252,3,50.1248259741268,3.5
+coupledduffing,Coupled Forced Duffing,fisher,Fisher,4,6,0.0017404136450633,True,0.0030821976774157,4,350.01734830195943,2.5
+coupledduffing,Coupled Forced Duffing,fisher,Fisher,5,6,0.0034539399770866,True,0.0031176030170728,4,253.59634969975795,2.5
+coupledduffing,Coupled Forced Duffing,fisher,Fisher,6,6,0.0010510094148238,True,0.001160232238947,5,251.1663274836202,1.5
+coupledduffing,Coupled Forced Duffing,fisher,Fisher,7,6,0.0008494387081798,True,0.0013597129310678,3,150.07330694219124,3.5
+coupledduffing,Coupled Forced Duffing,fisher,Fisher,8,6,0.0029523513514739,True,0.0016922654885583,5,350.1313394755652,1.5
+coupledduffing,Coupled Forced Duffing,fisher,Fisher,9,6,0.0013024780186718,True,0.0011173135795695,3,150.53192236551345,3.5
+coupledduffing,Coupled Forced Duffing,fisher,Fisher,10,6,0.0014632249951313,True,0.001330323856077,3,150.03436191806762,3.5
+coupledduffing,Coupled Forced Duffing,fisher,Fisher,11,6,0.0008224875911582,True,0.001100314209427,3,51.36228423569221,3.5
+coupledduffing,Coupled Forced Duffing,random,Random,0,6,0.0031838655107532,True,0.0089755683799962,3,50.42521232407687,3.5
+coupledduffing,Coupled Forced Duffing,random,Random,1,6,0.003749109783831,True,0.0026321613360705,4,250.2576074974081,2.5
+coupledduffing,Coupled Forced Duffing,random,Random,2,6,0.0019918549151935,True,0.0042923090731607,3,50.46095375669916,3.5
+coupledduffing,Coupled Forced Duffing,random,Random,3,6,0.0013438576451303,False,0.4555696739922887,7,150.15549248648193,0.0
+coupledduffing,Coupled Forced Duffing,random,Random,4,6,100.0,False,0.929320803537232,7,600.0,0.0
+coupledduffing,Coupled Forced Duffing,random,Random,5,6,0.2120764835491473,False,0.1744494555752109,7,251.86255249989665,0.0
+coupledduffing,Coupled Forced Duffing,random,Random,6,6,0.497572914663025,False,0.2705296992046548,7,251.39461816114027,0.0
+coupledduffing,Coupled Forced Duffing,random,Random,7,6,0.7268333395177813,False,0.2159015979747312,7,550.3634166697589,0.0
+coupledduffing,Coupled Forced Duffing,random,Random,8,6,0.002120781747179,True,0.0029840769295524,3,250.00720867684672,3.5
+coupledduffing,Coupled Forced Duffing,random,Random,9,6,0.002466354286319,True,0.0039583750964674,4,150.42306911688874,2.5
+coupledduffing,Coupled Forced Duffing,random,Random,10,6,0.0032355837331516,False,0.0582524095225617,7,250.20940757641358,0.0
+coupledduffing,Coupled Forced Duffing,random,Random,11,6,0.0026503349256736,True,0.0019823083197836,5,153.63691682607632,1.5
+coupledduffing,Coupled Forced Duffing,tvq_full,TVQ+ full,0,6,0.0015333990860595,True,0.0036189314061101,5,250.05940395886742,1.5
+coupledduffing,Coupled Forced Duffing,tvq_full,TVQ+ full,1,6,0.00380449025804,True,0.0022450794636663,6,350.0102062440649,0.5
+coupledduffing,Coupled Forced Duffing,tvq_full,TVQ+ full,2,6,0.0019959625217758,True,0.0014203773613582,3,150.05206777582703,3.5
+coupledduffing,Coupled Forced Duffing,tvq_full,TVQ+ full,3,6,0.0013697198078761,True,0.0029874880172725,2,150.0061188985275,4.5
+coupledduffing,Coupled Forced Duffing,tvq_full,TVQ+ full,4,6,0.0018654844691546,True,0.0022536097775733,5,250.07420762437079,1.5
+coupledduffing,Coupled Forced Duffing,tvq_full,TVQ+ full,5,6,0.0036462283135301,True,0.0014228125155374,4,350.0120237898426,2.5
+coupledduffing,Coupled Forced Duffing,tvq_full,TVQ+ full,6,6,0.001128761250697,True,0.0030401434938035,4,250.42617217277194,2.5
+coupledduffing,Coupled Forced Duffing,tvq_full,TVQ+ full,7,6,0.0037175700538835,True,0.0023383534882064,4,250.55521431940076,2.5
+coupledduffing,Coupled Forced Duffing,tvq_full,TVQ+ full,8,6,0.001768403148029,True,0.0019814072631718,4,250.72731971923645,2.5
+coupledduffing,Coupled Forced Duffing,tvq_full,TVQ+ full,9,6,0.0024675791349517,True,0.0012761860712857,3,150.06834806235184,3.5
+coupledduffing,Coupled Forced Duffing,tvq_full,TVQ+ full,10,6,0.0005931949280002,True,0.0019193996596427,2,50.146927295248446,4.5
+coupledduffing,Coupled Forced Duffing,tvq_full,TVQ+ full,11,6,0.0026174051917292,True,0.0021658244226807,5,153.6376119049359,1.5
+coupledduffing,Coupled Forced Duffing,tvq_tuned,TVQ+ tuned,0,6,0.0011368451073289,True,0.0023824630907077,3,150.18618599440128,3.5
+coupledduffing,Coupled Forced Duffing,tvq_tuned,TVQ+ tuned,1,6,0.00380449025804,True,0.0022450794636663,6,350.0102062440649,0.5
+coupledduffing,Coupled Forced Duffing,tvq_tuned,TVQ+ tuned,2,6,0.0019959625217758,True,0.0014203773613582,3,150.05206777582703,3.5
+coupledduffing,Coupled Forced Duffing,tvq_tuned,TVQ+ tuned,3,6,0.0013697198078761,True,0.0029874880172725,2,150.0061188985275,4.5
+coupledduffing,Coupled Forced Duffing,tvq_tuned,TVQ+ tuned,4,6,0.0013303293835716,True,0.0018987346696636,5,250.07349230350863,1.5
+coupledduffing,Coupled Forced Duffing,tvq_tuned,TVQ+ tuned,5,6,0.0024682229863785,True,0.0025540196504401,4,250.0120097440475,2.5
+coupledduffing,Coupled Forced Duffing,tvq_tuned,TVQ+ tuned,6,6,0.001128761250697,True,0.0030401434938035,4,250.42617217277194,2.5
+coupledduffing,Coupled Forced Duffing,tvq_tuned,TVQ+ tuned,7,6,0.0018495096397021,True,0.0020292644090509,4,150.85168458788075,2.5
+coupledduffing,Coupled Forced Duffing,tvq_tuned,TVQ+ tuned,8,6,0.0024535728723987,True,0.0022561733097101,4,251.4125515763374,2.5
+coupledduffing,Coupled Forced Duffing,tvq_tuned,TVQ+ tuned,9,6,0.0007535297759883,True,0.0009631700795357,3,150.06699628961027,3.5
+coupledduffing,Coupled Forced Duffing,tvq_tuned,TVQ+ tuned,10,6,0.0018446959971356,True,0.0031993695744948,2,50.152608575442436,4.5
+coupledduffing,Coupled Forced Duffing,tvq_tuned,TVQ+ tuned,11,6,0.002106854610122,True,0.0025192096425369,3,50.64411785912737,3.5
+coupledduffing,Coupled Forced Duffing,wo_epig,TVQ+ w/o EPIG,0,6,0.0025517390708271,True,0.0018590821391433,5,250.1728440696802,1.5
+coupledduffing,Coupled Forced Duffing,wo_epig,TVQ+ w/o EPIG,1,6,0.0011903587211379,True,0.0018251362307617,5,250.30682217472906,1.5
+coupledduffing,Coupled Forced Duffing,wo_epig,TVQ+ w/o EPIG,2,6,0.0023573866514521,True,0.0017628689573531,5,350.015051305598,1.5
+coupledduffing,Coupled Forced Duffing,wo_epig,TVQ+ w/o EPIG,3,6,0.001295900713005,True,0.0018957075905903,4,350.00624323716994,2.5
+coupledduffing,Coupled Forced Duffing,wo_epig,TVQ+ w/o EPIG,4,6,0.0025028734831571,True,0.0044705359373286,6,450.33110494137344,0.5
+coupledduffing,Coupled Forced Duffing,wo_epig,TVQ+ w/o EPIG,5,6,0.0022664937993783,True,0.0012894249472778,4,250.01038478707275,2.5
+coupledduffing,Coupled Forced Duffing,wo_epig,TVQ+ w/o EPIG,6,6,0.0943336418490742,False,0.1568626314550409,7,351.38082813080973,0.0
+coupledduffing,Coupled Forced Duffing,wo_epig,TVQ+ w/o EPIG,7,6,0.0046511969757298,True,0.0035207432353903,6,450.05118160401156,0.5
+coupledduffing,Coupled Forced Duffing,wo_epig,TVQ+ w/o EPIG,8,6,0.0087803667381845,True,0.0038723946311445,5,350.73448947096665,1.5
+coupledduffing,Coupled Forced Duffing,wo_epig,TVQ+ w/o EPIG,9,6,0.0014720625521253,True,0.002809196920731,6,350.9495340204918,0.5
+coupledduffing,Coupled Forced Duffing,wo_epig,TVQ+ w/o EPIG,10,6,0.0015719608437867,True,0.0016437448481438,2,50.150834429403254,4.5
+coupledduffing,Coupled Forced Duffing,wo_epig,TVQ+ w/o EPIG,11,6,0.0043476486695877,True,0.0026556947068453,6,153.9318206281253,0.5
+coupledduffing,Coupled Forced Duffing,wo_fisher,TVQ+ w/o Fisher,0,6,0.0014405546408479,True,0.0016869980731539,5,250.01505830407433,1.5
+coupledduffing,Coupled Forced Duffing,wo_fisher,TVQ+ w/o Fisher,1,6,0.001547416449366,True,0.0057420470456009,5,250.49267613162974,1.5
+coupledduffing,Coupled Forced Duffing,wo_fisher,TVQ+ w/o Fisher,2,6,0.0020552895123216,True,0.0015483231498826,3,150.05230619018815,3.5
+coupledduffing,Coupled Forced Duffing,wo_fisher,TVQ+ w/o Fisher,3,6,0.0013316447996796,True,0.0031302729428224,2,150.00572215022856,4.5
+coupledduffing,Coupled Forced Duffing,wo_fisher,TVQ+ w/o Fisher,4,6,0.0010113374830461,True,0.0012464713266295,5,450.0068715702058,1.5
+coupledduffing,Coupled Forced Duffing,wo_fisher,TVQ+ w/o Fisher,5,6,0.0028622094251517,True,0.0017496299465046,4,350.01163178039843,2.5
+coupledduffing,Coupled Forced Duffing,wo_fisher,TVQ+ w/o Fisher,6,6,0.0035387635873129,True,0.0030809151616819,6,350.23391521488503,0.5
+coupledduffing,Coupled Forced Duffing,wo_fisher,TVQ+ w/o Fisher,7,6,0.0039282509105235,True,0.0030741958534754,4,350.0157341018394,2.5
+coupledduffing,Coupled Forced Duffing,wo_fisher,TVQ+ w/o Fisher,8,6,0.0013624482599761,True,0.0011926644399201,5,251.12435172424918,1.5
+coupledduffing,Coupled Forced Duffing,wo_fisher,TVQ+ w/o Fisher,9,6,0.0016028746982918,True,0.0020960875200806,6,350.9495994265649,0.5
+coupledduffing,Coupled Forced Duffing,wo_fisher,TVQ+ w/o Fisher,10,6,0.0011903622958633,True,0.0019318860742732,2,50.14996696387717,4.5
+coupledduffing,Coupled Forced Duffing,wo_fisher,TVQ+ w/o Fisher,11,6,0.0020252395476136,True,0.0021840113628516,5,153.63731582211386,1.5
+coupledduffing,Coupled Forced Duffing,wo_mdl,TVQ+ w/o MDL,0,6,0.0012957655142941,True,0.0019290617669662,5,250.060140481131,1.5
+coupledduffing,Coupled Forced Duffing,wo_mdl,TVQ+ w/o MDL,1,6,0.0014355118464034,True,0.0024371938313766,5,350.0717099780805,1.5
+coupledduffing,Coupled Forced Duffing,wo_mdl,TVQ+ w/o MDL,2,6,0.0019959625217758,True,0.0014203773613582,3,150.05206777582703,3.5
+coupledduffing,Coupled Forced Duffing,wo_mdl,TVQ+ w/o MDL,3,6,0.0013697198078761,True,0.0029874880172725,2,150.0061188985275,4.5
+coupledduffing,Coupled Forced Duffing,wo_mdl,TVQ+ w/o MDL,4,6,0.0018654844691546,True,0.0022536097775733,5,250.07420762437079,1.5
+coupledduffing,Coupled Forced Duffing,wo_mdl,TVQ+ w/o MDL,5,6,0.0036462283135301,True,0.0014228125155374,4,350.0120237898426,2.5
+coupledduffing,Coupled Forced Duffing,wo_mdl,TVQ+ w/o MDL,6,6,0.001128761250697,True,0.0030401434938035,4,250.42617217277194,2.5
+coupledduffing,Coupled Forced Duffing,wo_mdl,TVQ+ w/o MDL,7,6,0.0018495096397021,True,0.0020292644090509,4,150.85168458788075,2.5
+coupledduffing,Coupled Forced Duffing,wo_mdl,TVQ+ w/o MDL,8,6,0.0025129331973486,True,0.0026122045068895,4,251.41258125649986,2.5
+coupledduffing,Coupled Forced Duffing,wo_mdl,TVQ+ w/o MDL,9,6,0.0019214640619609,True,0.0026063042010167,5,350.34301476915084,1.5
+coupledduffing,Coupled Forced Duffing,wo_mdl,TVQ+ w/o MDL,10,6,0.0005931949280002,True,0.0019193996596427,2,50.146927295248446,4.5
+coupledduffing,Coupled Forced Duffing,wo_mdl,TVQ+ w/o MDL,11,6,0.0033594272218519,True,0.0020028795923517,5,251.39326095879778,1.5
+coupledduffing,Coupled Forced Duffing,wo_risk,TVQ+ w/o risk,0,6,0.0015333990860595,True,0.0036189314061101,5,250.05940395886742,1.5
+coupledduffing,Coupled Forced Duffing,wo_risk,TVQ+ w/o risk,1,6,0.00380449025804,True,0.0022450794636663,6,350.0102062440649,0.5
+coupledduffing,Coupled Forced Duffing,wo_risk,TVQ+ w/o risk,2,6,0.0019959625217758,True,0.0014203773613582,3,150.05206777582703,3.5
+coupledduffing,Coupled Forced Duffing,wo_risk,TVQ+ w/o risk,3,6,0.0013697198078761,True,0.0029874880172725,2,150.0061188985275,4.5
+coupledduffing,Coupled Forced Duffing,wo_risk,TVQ+ w/o risk,4,6,0.0013303293835716,True,0.0018987346696636,5,250.07349230350863,1.5
+coupledduffing,Coupled Forced Duffing,wo_risk,TVQ+ w/o risk,5,6,0.0036462283135301,True,0.0014228125155374,4,350.0120237898426,2.5
+coupledduffing,Coupled Forced Duffing,wo_risk,TVQ+ w/o risk,6,6,0.001128761250697,True,0.0030401434938035,4,250.42617217277194,2.5
+coupledduffing,Coupled Forced Duffing,wo_risk,TVQ+ w/o risk,7,6,0.0044094195826192,True,0.0027834361716431,4,250.55556024416512,2.5
+coupledduffing,Coupled Forced Duffing,wo_risk,TVQ+ w/o risk,8,6,0.0013648494013731,True,0.0028295890808817,4,250.72711794236312,2.5
+coupledduffing,Coupled Forced Duffing,wo_risk,TVQ+ w/o risk,9,6,0.0006502150494625,True,0.0021465062050871,3,150.06507345268017,3.5
+coupledduffing,Coupled Forced Duffing,wo_risk,TVQ+ w/o risk,10,6,0.0005931949280002,True,0.0019193996596427,2,50.146927295248446,4.5
+coupledduffing,Coupled Forced Duffing,wo_risk,TVQ+ w/o risk,11,6,0.002106854610122,True,0.0025192096425369,3,50.64411785912737,3.5
+coupledduffing,Coupled Forced Duffing,wo_support,TVQ+ w/o support,0,6,0.0014568537990523,True,0.0016622369986164,6,352.74057843157203,0.5
+coupledduffing,Coupled Forced Duffing,wo_support,TVQ+ w/o support,1,6,0.0024061618767313,True,0.003718941410224,6,351.9093207970866,0.5
+coupledduffing,Coupled Forced Duffing,wo_support,TVQ+ w/o support,2,6,0.0019778628663358,True,0.0024080268703247,5,252.5768503659523,1.5
+coupledduffing,Coupled Forced Duffing,wo_support,TVQ+ w/o support,3,6,0.0019431049172016,True,0.001193058978605,3,150.01001017564712,3.5
+coupledduffing,Coupled Forced Duffing,wo_support,TVQ+ w/o support,4,6,0.0024330458099588,True,0.0014633474744958,6,350.3299098881274,0.5
+coupledduffing,Coupled Forced Duffing,wo_support,TVQ+ w/o support,5,6,0.0024595500561507,True,0.0025703223748468,4,251.65721292641743,2.5
+coupledduffing,Coupled Forced Duffing,wo_support,TVQ+ w/o support,6,6,0.0030987378178621,True,0.0018697725030747,5,251.45843256509073,1.5
+coupledduffing,Coupled Forced Duffing,wo_support,TVQ+ w/o support,7,6,0.0036960826282085,True,0.0034752239486524,5,350.66352968518424,1.5
+coupledduffing,Coupled Forced Duffing,wo_support,TVQ+ w/o support,8,6,0.0037529855567945,True,0.0022440971732003,5,350.03720707374384,1.5
+coupledduffing,Coupled Forced Duffing,wo_support,TVQ+ w/o support,9,6,0.0013486524168227,True,0.00172176465134,4,150.17707443956226,2.5
+coupledduffing,Coupled Forced Duffing,wo_support,TVQ+ w/o support,10,6,0.0021034022479589,True,0.0020869482844997,4,50.45335443452933,2.5
+coupledduffing,Coupled Forced Duffing,wo_support,TVQ+ w/o support,11,6,0.002453184352574,False,0.1078651702385228,7,350.3721324754361,0.0
+dragprojectile,Quadratic Drag Projectile,fisher,Fisher,0,2,0.0004201345312753,True,5.822416247809885e-05,1,50.001164163989486,1.5
+dragprojectile,Quadratic Drag Projectile,fisher,Fisher,1,2,0.0004507257481647,True,0.0004600588745397,1,50.006468586978905,1.5
+dragprojectile,Quadratic Drag Projectile,fisher,Fisher,2,2,0.0005341456488811,True,0.0007125742342373,2,51.20556533818322,0.5
+dragprojectile,Quadratic Drag Projectile,fisher,Fisher,3,2,0.0003809983723473,True,0.0003105502416014,2,1.9637601282709616,0.5
+dragprojectile,Quadratic Drag Projectile,fisher,Fisher,4,2,0.0008814975696526,True,0.0001624497171936,1,50.001931365063626,1.5
+dragprojectile,Quadratic Drag Projectile,fisher,Fisher,5,2,0.0005573864670098,True,0.0007796790743898,2,0.5635079632400478,0.5
+dragprojectile,Quadratic Drag Projectile,fisher,Fisher,6,2,0.0006196774445267,True,0.0007359221451643,1,50.00120258638042,1.5
+dragprojectile,Quadratic Drag Projectile,fisher,Fisher,7,2,0.000450678662035,True,0.000359625881954,1,50.002063110736295,1.5
+dragprojectile,Quadratic Drag Projectile,fisher,Fisher,8,2,0.0004802814747346,True,0.000943893527513,1,50.00136752373262,1.5
+dragprojectile,Quadratic Drag Projectile,fisher,Fisher,9,2,0.000476637126739,True,0.000568550179871,2,50.661107409155626,0.5
+dragprojectile,Quadratic Drag Projectile,fisher,Fisher,10,2,0.000351492947853,True,0.0004565754593595,2,1.1385636143378532,0.5
+dragprojectile,Quadratic Drag Projectile,fisher,Fisher,11,2,0.0002297673968693,True,5.27059810695947e-05,1,0.5106585971846569,1.5
+dragprojectile,Quadratic Drag Projectile,random,Random,0,2,0.0086818496766665,True,0.0008274754940452,1,50.01133503701783,1.5
+dragprojectile,Quadratic Drag Projectile,random,Random,1,2,0.0009276989734321,True,0.0001332327548654,1,50.00142263770688,1.5
+dragprojectile,Quadratic Drag Projectile,random,Random,2,2,100.0,False,0.2556659219159523,3,200.0,0.0
+dragprojectile,Quadratic Drag Projectile,random,Random,3,2,0.8538008531855176,False,0.0893399952958408,3,3.183739735516488,0.0
+dragprojectile,Quadratic Drag Projectile,random,Random,4,2,0.0005399164037867,True,0.0004109184322146,1,50.00079945391463,1.5
+dragprojectile,Quadratic Drag Projectile,random,Random,5,2,3.678945729386316,False,0.1871095624107953,3,102.24367835412792,0.0
+dragprojectile,Quadratic Drag Projectile,random,Random,6,2,1.097151668108901,False,0.0495886651231651,3,51.48346566461685,0.0
+dragprojectile,Quadratic Drag Projectile,random,Random,7,2,1.1782293847396867,False,0.0442557865286064,3,51.04150157476181,0.0
+dragprojectile,Quadratic Drag Projectile,random,Random,8,2,0.0008696048418632,True,0.0002412577596851,2,52.14387545120879,0.5
+dragprojectile,Quadratic Drag Projectile,random,Random,9,2,0.0019260161521031,True,0.0002126488380153,1,50.00290892151521,1.5
+dragprojectile,Quadratic Drag Projectile,random,Random,10,2,0.3570312413120383,False,0.1590000173768866,3,100.65849644497743,0.0
+dragprojectile,Quadratic Drag Projectile,random,Random,11,2,0.0017448878140862,True,0.000167189122028,2,1.458154729465432,0.5
+dragprojectile,Quadratic Drag Projectile,tvq_full,TVQ+ full,0,2,0.0033808350422616,True,0.0007681449781388,2,150.00169041752113,0.5
+dragprojectile,Quadratic Drag Projectile,tvq_full,TVQ+ full,1,2,0.0003086724444237,True,0.0004013263093479,2,51.002524124539306,0.5
+dragprojectile,Quadratic Drag Projectile,tvq_full,TVQ+ full,2,2,0.000813517931231,True,0.0004991006743682,2,51.71153205009287,0.5
+dragprojectile,Quadratic Drag Projectile,tvq_full,TVQ+ full,3,2,0.2943459139320907,False,1.0643470281322556,3,2.699112882085132,0.0
+dragprojectile,Quadratic Drag Projectile,tvq_full,TVQ+ full,4,2,0.0009533576113367,True,0.0001750451329719,2,51.96603334499021,0.5
+dragprojectile,Quadratic Drag Projectile,tvq_full,TVQ+ full,5,2,0.001063148970351,True,6.692651558026415e-05,2,0.5893519116502227,0.5
+dragprojectile,Quadratic Drag Projectile,tvq_full,TVQ+ full,6,2,0.2406138229348012,False,0.6570454180604435,3,50.28599403642623,0.0
+dragprojectile,Quadratic Drag Projectile,tvq_full,TVQ+ full,7,2,0.0008579103906676,True,0.0008704782078506,1,50.00118643072982,1.5
+dragprojectile,Quadratic Drag Projectile,tvq_full,TVQ+ full,8,2,0.0006408974077474,True,0.0007012252409874,2,50.122346537584065,0.5
+dragprojectile,Quadratic Drag Projectile,tvq_full,TVQ+ full,9,2,0.0001542243261311,True,0.0002681042222732,2,50.66450486282578,0.5
+dragprojectile,Quadratic Drag Projectile,tvq_full,TVQ+ full,10,2,0.0009704473917292,True,0.0006716097342776,1,0.4814692015712378,1.5
+dragprojectile,Quadratic Drag Projectile,tvq_full,TVQ+ full,11,2,0.0005098526118844,True,0.0008553124861067,2,1.9327337523599535,0.5
+dragprojectile,Quadratic Drag Projectile,tvq_tuned,TVQ+ tuned,0,2,0.0033808350422616,True,0.0007681449781388,2,150.00169041752113,0.5
+dragprojectile,Quadratic Drag Projectile,tvq_tuned,TVQ+ tuned,1,2,0.0004192742331358,True,0.0003702705254983,2,51.00257942543366,0.5
+dragprojectile,Quadratic Drag Projectile,tvq_tuned,TVQ+ tuned,2,2,0.000815124845878,True,0.0004881460596489,2,51.711532853550196,0.5
+dragprojectile,Quadratic Drag Projectile,tvq_tuned,TVQ+ tuned,3,2,0.2943459139320907,False,1.0643470281322556,3,2.699112882085132,0.0
+dragprojectile,Quadratic Drag Projectile,tvq_tuned,TVQ+ tuned,4,2,0.0009533576113367,True,0.0001750451329719,2,51.96603334499021,0.5
+dragprojectile,Quadratic Drag Projectile,tvq_tuned,TVQ+ tuned,5,2,0.001063148970351,True,6.692651558026415e-05,2,0.5893519116502227,0.5
+dragprojectile,Quadratic Drag Projectile,tvq_tuned,TVQ+ tuned,6,2,0.0008788645742987,True,0.0002139827664228,2,50.16612655724598,0.5
+dragprojectile,Quadratic Drag Projectile,tvq_tuned,TVQ+ tuned,7,2,0.0006678332675431,True,0.0006314778061579,1,50.0010231582094,1.5
+dragprojectile,Quadratic Drag Projectile,tvq_tuned,TVQ+ tuned,8,2,0.0007759354504664,True,0.0007009111913775,1,50.001427741989076,1.5
+dragprojectile,Quadratic Drag Projectile,tvq_tuned,TVQ+ tuned,9,2,0.0001787664685816,True,0.0003137410767555,2,50.66451713389701,0.5
+dragprojectile,Quadratic Drag Projectile,tvq_tuned,TVQ+ tuned,10,2,0.0003866039455954,True,8.354519054629917e-05,1,0.4806862802435432,1.5
+dragprojectile,Quadratic Drag Projectile,tvq_tuned,TVQ+ tuned,11,2,0.0005098526118844,True,0.0008553124861067,2,1.9327337523599535,0.5
+dragprojectile,Quadratic Drag Projectile,wo_epig,TVQ+ w/o EPIG,0,2,0.0057322940077816,True,0.0003604232861606,2,150.00286614700389,0.5
+dragprojectile,Quadratic Drag Projectile,wo_epig,TVQ+ w/o EPIG,1,2,0.0003086724444237,True,0.0004013263093479,2,51.002524124539306,0.5
+dragprojectile,Quadratic Drag Projectile,wo_epig,TVQ+ w/o EPIG,2,2,0.000813517931231,True,0.0004991006743682,2,51.71153205009287,0.5
+dragprojectile,Quadratic Drag Projectile,wo_epig,TVQ+ w/o EPIG,3,2,0.2943459139320907,False,1.0643470281322556,3,2.699112882085132,0.0
+dragprojectile,Quadratic Drag Projectile,wo_epig,TVQ+ w/o EPIG,4,2,0.0009533576113367,True,0.0001750451329719,2,51.96603334499021,0.5
+dragprojectile,Quadratic Drag Projectile,wo_epig,TVQ+ w/o EPIG,5,2,0.0015206492177901,True,0.0002243386881727,2,0.5895806617739423,0.5
+dragprojectile,Quadratic Drag Projectile,wo_epig,TVQ+ w/o EPIG,6,2,0.0010763508544271,True,0.000498223376619,2,50.166225300386046,0.5
+dragprojectile,Quadratic Drag Projectile,wo_epig,TVQ+ w/o EPIG,7,2,0.0008579103906676,True,0.0008704782078506,1,50.00118643072982,1.5
+dragprojectile,Quadratic Drag Projectile,wo_epig,TVQ+ w/o EPIG,8,2,0.0013009846525832,True,0.000593296015757,2,50.122676581206484,0.5
+dragprojectile,Quadratic Drag Projectile,wo_epig,TVQ+ w/o EPIG,9,2,0.0005521634916011,True,0.0001366016111299,2,150.0002760817458,0.5
+dragprojectile,Quadratic Drag Projectile,wo_epig,TVQ+ w/o EPIG,10,2,0.000238349776178,True,0.0001223237945619,1,0.4811031527634622,1.5
+dragprojectile,Quadratic Drag Projectile,wo_epig,TVQ+ w/o EPIG,11,2,0.1742336300434494,False,0.0649776726267924,3,2.0195956410757363,0.0
+dragprojectile,Quadratic Drag Projectile,wo_fisher,TVQ+ w/o Fisher,0,2,0.0057322940077816,True,0.0003604232861606,2,150.00286614700389,0.5
+dragprojectile,Quadratic Drag Projectile,wo_fisher,TVQ+ w/o Fisher,1,2,0.0003086724444237,True,0.0004013263093479,2,51.002524124539306,0.5
+dragprojectile,Quadratic Drag Projectile,wo_fisher,TVQ+ w/o Fisher,2,2,0.000813517931231,True,0.0004991006743682,2,51.71153205009287,0.5
+dragprojectile,Quadratic Drag Projectile,wo_fisher,TVQ+ w/o Fisher,3,2,0.2943459139320907,False,1.0643470281322556,3,2.699112882085132,0.0
+dragprojectile,Quadratic Drag Projectile,wo_fisher,TVQ+ w/o Fisher,4,2,0.0009533576113367,True,0.0001750451329719,2,51.96603334499021,0.5
+dragprojectile,Quadratic Drag Projectile,wo_fisher,TVQ+ w/o Fisher,5,2,0.001063148970351,True,6.692651558026415e-05,2,0.5893519116502227,0.5
+dragprojectile,Quadratic Drag Projectile,wo_fisher,TVQ+ w/o Fisher,6,2,0.2406138229348012,False,0.6570454180604435,3,50.28599403642623,0.0
+dragprojectile,Quadratic Drag Projectile,wo_fisher,TVQ+ w/o Fisher,7,2,0.0008579103906676,True,0.0008704782078506,1,50.00118643072982,1.5
+dragprojectile,Quadratic Drag Projectile,wo_fisher,TVQ+ w/o Fisher,8,2,0.0006408974077474,True,0.0007012252409874,2,50.122346537584065,0.5
+dragprojectile,Quadratic Drag Projectile,wo_fisher,TVQ+ w/o Fisher,9,2,0.0001542243261311,True,0.0002681042222732,2,50.66450486282578,0.5
+dragprojectile,Quadratic Drag Projectile,wo_fisher,TVQ+ w/o Fisher,10,2,0.000238349776178,True,0.0001223237945619,1,0.4811031527634622,1.5
+dragprojectile,Quadratic Drag Projectile,wo_fisher,TVQ+ w/o Fisher,11,2,0.1742336300434494,False,0.0649776726267924,3,2.0195956410757363,0.0
+dragprojectile,Quadratic Drag Projectile,wo_mdl,TVQ+ w/o MDL,0,2,0.0033808350422616,True,0.0007681449781388,2,150.00169041752113,0.5
+dragprojectile,Quadratic Drag Projectile,wo_mdl,TVQ+ w/o MDL,1,2,0.0003086724444237,True,0.0004013263093479,2,51.002524124539306,0.5
+dragprojectile,Quadratic Drag Projectile,wo_mdl,TVQ+ w/o MDL,2,2,0.000813517931231,True,0.0004991006743682,2,51.71153205009287,0.5
+dragprojectile,Quadratic Drag Projectile,wo_mdl,TVQ+ w/o MDL,3,2,0.2943459139320907,False,1.0643470281322556,3,2.699112882085132,0.0
+dragprojectile,Quadratic Drag Projectile,wo_mdl,TVQ+ w/o MDL,4,2,0.0009533576113367,True,0.0001750451329719,2,51.96603334499021,0.5
+dragprojectile,Quadratic Drag Projectile,wo_mdl,TVQ+ w/o MDL,5,2,0.001063148970351,True,6.692651558026415e-05,2,0.5893519116502227,0.5
+dragprojectile,Quadratic Drag Projectile,wo_mdl,TVQ+ w/o MDL,6,2,0.2406138229348012,False,0.6570454180604435,3,50.28599403642623,0.0
+dragprojectile,Quadratic Drag Projectile,wo_mdl,TVQ+ w/o MDL,7,2,0.0008579103906676,True,0.0008704782078506,1,50.00118643072982,1.5
+dragprojectile,Quadratic Drag Projectile,wo_mdl,TVQ+ w/o MDL,8,2,0.0006408974077474,True,0.0007012252409874,2,50.122346537584065,0.5
+dragprojectile,Quadratic Drag Projectile,wo_mdl,TVQ+ w/o MDL,9,2,0.0001542243261311,True,0.0002681042222732,2,50.66450486282578,0.5
+dragprojectile,Quadratic Drag Projectile,wo_mdl,TVQ+ w/o MDL,10,2,0.0009704473917292,True,0.0006716097342776,1,0.4814692015712378,1.5
+dragprojectile,Quadratic Drag Projectile,wo_mdl,TVQ+ w/o MDL,11,2,0.0005098526118844,True,0.0008553124861067,2,1.9327337523599535,0.5
+dragprojectile,Quadratic Drag Projectile,wo_risk,TVQ+ w/o risk,0,2,0.0033808350422616,True,0.0007681449781388,2,150.00169041752113,0.5
+dragprojectile,Quadratic Drag Projectile,wo_risk,TVQ+ w/o risk,1,2,0.0004192742331358,True,0.0003702705254983,2,51.00257942543366,0.5
+dragprojectile,Quadratic Drag Projectile,wo_risk,TVQ+ w/o risk,2,2,0.000813517931231,True,0.0004991006743682,2,51.71153205009287,0.5
+dragprojectile,Quadratic Drag Projectile,wo_risk,TVQ+ w/o risk,3,2,0.2943459139320907,False,1.0643470281322556,3,2.699112882085132,0.0
+dragprojectile,Quadratic Drag Projectile,wo_risk,TVQ+ w/o risk,4,2,0.0009533576113367,True,0.0001750451329719,2,51.96603334499021,0.5
+dragprojectile,Quadratic Drag Projectile,wo_risk,TVQ+ w/o risk,5,2,0.001063148970351,True,6.692651558026415e-05,2,0.5893519116502227,0.5
+dragprojectile,Quadratic Drag Projectile,wo_risk,TVQ+ w/o risk,6,2,0.0008788645742987,True,0.0002139827664228,2,50.16612655724598,0.5
+dragprojectile,Quadratic Drag Projectile,wo_risk,TVQ+ w/o risk,7,2,0.0006678332675431,True,0.0006314778061579,1,50.0010231582094,1.5
+dragprojectile,Quadratic Drag Projectile,wo_risk,TVQ+ w/o risk,8,2,0.0007759354504664,True,0.0007009111913775,1,50.001427741989076,1.5
+dragprojectile,Quadratic Drag Projectile,wo_risk,TVQ+ w/o risk,9,2,0.0001787664685816,True,0.0003137410767555,2,50.66451713389701,0.5
+dragprojectile,Quadratic Drag Projectile,wo_risk,TVQ+ w/o risk,10,2,0.0007321443731085,True,0.0004125790379278,1,0.48135005006192744,1.5
+dragprojectile,Quadratic Drag Projectile,wo_risk,TVQ+ w/o risk,11,2,0.0005098526118844,True,0.0008553124861067,2,1.9327337523599535,0.5
+dragprojectile,Quadratic Drag Projectile,wo_support,TVQ+ w/o support,0,2,0.1121239174746646,False,0.0985596979409001,3,150.05606195873733,0.0
+dragprojectile,Quadratic Drag Projectile,wo_support,TVQ+ w/o support,1,2,0.0004254198668131,True,0.0004516738205948,2,50.87221447007413,0.5
+dragprojectile,Quadratic Drag Projectile,wo_support,TVQ+ w/o support,2,2,0.0003875873788472,True,0.0006689758401955,2,51.205492059048204,0.5
+dragprojectile,Quadratic Drag Projectile,wo_support,TVQ+ w/o support,3,2,0.2937987629822549,False,1.0632413815829242,3,2.1001001987203045,0.0
+dragprojectile,Quadratic Drag Projectile,wo_support,TVQ+ w/o support,4,2,0.0011932439093972,True,0.0001295475375185,2,51.96687042907773,0.5
+dragprojectile,Quadratic Drag Projectile,wo_support,TVQ+ w/o support,5,2,0.0006581698123143,True,0.0008717666904312,2,0.5938325004496067,0.5
+dragprojectile,Quadratic Drag Projectile,wo_support,TVQ+ w/o support,6,2,0.0005235129199594,True,0.0001422696030871,2,50.22809495839074,0.5
+dragprojectile,Quadratic Drag Projectile,wo_support,TVQ+ w/o support,7,2,0.0004465596970659,True,0.0003384153834867,2,50.082124411716286,0.5
+dragprojectile,Quadratic Drag Projectile,wo_support,TVQ+ w/o support,8,2,0.0005023370289707,True,0.0010366853307665,1,50.00083043849884,1.5
+dragprojectile,Quadratic Drag Projectile,wo_support,TVQ+ w/o support,9,2,0.0005190341198516,True,0.0003812418606468,2,50.66112860765218,0.5
+dragprojectile,Quadratic Drag Projectile,wo_support,TVQ+ w/o support,10,2,0.0003910601857244,True,0.0005444234749264,1,0.4808095473178802,1.5
+dragprojectile,Quadratic Drag Projectile,wo_support,TVQ+ w/o support,11,2,0.0004716096636915,True,0.000471499419633,2,1.6545887634461893,0.5
+duffing,Duffing oscillator,fisher,Fisher,0,4,0.0071119741109664,True,0.002507193914095,1,50.02758557432879,3.5
+duffing,Duffing oscillator,fisher,Fisher,1,4,0.0022733161792881,True,0.0052402840890933,1,0.8322361540861903,3.5
+duffing,Duffing oscillator,fisher,Fisher,2,4,0.0019382822269569,True,0.0066407378882948,1,0.7763799760781501,3.5
+duffing,Duffing oscillator,fisher,Fisher,3,4,0.0021204750843535,True,0.0037937312500417,2,150.01224143651385,2.5
+duffing,Duffing oscillator,fisher,Fisher,4,4,0.0026599894415026,True,0.003748119336249,2,51.05919780898042,2.5
+duffing,Duffing oscillator,fisher,Fisher,5,4,0.0018490109272927,True,0.003171825624632,1,50.00429430929707,3.5
+duffing,Duffing oscillator,fisher,Fisher,6,4,0.0004759592453309,True,0.0047741865256308,1,50.08199252352449,3.5
+duffing,Duffing oscillator,fisher,Fisher,7,4,0.0059841698927557,True,0.008660291908388,1,50.10603867174568,3.5
+duffing,Duffing oscillator,fisher,Fisher,8,4,0.0009965460927447,True,0.0059740833456315,1,50.010773086557464,3.5
+duffing,Duffing oscillator,fisher,Fisher,9,4,0.0023020999854351,True,0.0009853250722343,1,50.01036498255612,3.5
+duffing,Duffing oscillator,fisher,Fisher,10,4,0.0008958686831006,True,0.0094085335114234,1,50.01086649949822,3.5
+duffing,Duffing oscillator,fisher,Fisher,11,4,0.0016233863865278,True,0.0076580146968156,1,0.9667371170024213,3.5
+duffing,Duffing oscillator,random,Random,0,4,0.135795636115192,True,0.0530786178317709,3,151.06852877454136,1.5
+duffing,Duffing oscillator,random,Random,1,4,0.0040942729161452,True,0.0066045597038374,1,0.8357240239978034,3.5
+duffing,Duffing oscillator,random,Random,2,4,0.0066278843227644,True,0.0090576416846044,2,100.79269680710064,2.5
+duffing,Duffing oscillator,random,Random,3,4,0.0058414258972092,True,0.0046914001303482,2,150.01418135156865,2.5
+duffing,Duffing oscillator,random,Random,4,4,0.0057613676446764,True,0.0059505100233766,3,151.03796854184029,1.5
+duffing,Duffing oscillator,random,Random,5,4,0.0657978180691038,True,0.029438159966541,1,51.06976253612528,3.5
+duffing,Duffing oscillator,random,Random,6,4,0.0110739093419178,True,0.0049887894645888,4,250.50170842659384,0.5
+duffing,Duffing oscillator,random,Random,7,4,0.0237097958779426,True,0.0097274962778618,3,150.97473608037146,1.5
+duffing,Duffing oscillator,random,Random,8,4,0.0059324519820706,True,0.0032758125990862,2,150.01496021156532,2.5
+duffing,Duffing oscillator,random,Random,9,4,0.0085151861332159,True,0.0034173257993778,3,151.12966603152753,1.5
+duffing,Duffing oscillator,random,Random,10,4,0.0435438017319488,True,0.018397641074455,2,150.0824161849888,2.5
+duffing,Duffing oscillator,random,Random,11,4,0.0697479229173906,True,0.0307188035889103,3,2.5725814810562215,1.5
+duffing,Duffing oscillator,tvq_full,TVQ+ full,0,4,0.0027022094849846,True,0.0012405350656258,1,50.02106534411251,3.5
+duffing,Duffing oscillator,tvq_full,TVQ+ full,1,4,0.0026127877915281,True,0.0023392881494296,1,0.836787375815693,3.5
+duffing,Duffing oscillator,tvq_full,TVQ+ full,2,4,0.0011240291561583,True,0.0012278220820755,1,0.7824634456514697,3.5
+duffing,Duffing oscillator,tvq_full,TVQ+ full,3,4,0.0018261675820073,True,0.0015937448372141,2,51.1059410203654,2.5
+duffing,Duffing oscillator,tvq_full,TVQ+ full,4,4,0.0022523768723291,True,0.0074984774422766,2,150.08914420530397,2.5
+duffing,Duffing oscillator,tvq_full,TVQ+ full,5,4,0.0014024391204671,True,0.0021031051262415,2,50.99648474373459,2.5
+duffing,Duffing oscillator,tvq_full,TVQ+ full,6,4,0.0006428552078782,True,0.0022425871184736,2,150.00714721587744,2.5
+duffing,Duffing oscillator,tvq_full,TVQ+ full,7,4,0.0052194096150914,True,0.0058389157567874,2,150.01187902076174,2.5
+duffing,Duffing oscillator,tvq_full,TVQ+ full,8,4,0.0024778045797406,True,0.0025060856620067,1,50.00753950801974,3.5
+duffing,Duffing oscillator,tvq_full,TVQ+ full,9,4,0.0011885042537534,True,0.0042952172817277,1,50.00629739269454,3.5
+duffing,Duffing oscillator,tvq_full,TVQ+ full,10,4,0.003125315069445,True,0.0041429553573562,1,50.02333335095417,3.5
+duffing,Duffing oscillator,tvq_full,TVQ+ full,11,4,0.0022176704931922,True,0.0027554428238639,1,0.9666776116788052,3.5
+duffing,Duffing oscillator,tvq_tuned,TVQ+ tuned,0,4,0.0027022094849846,True,0.0012405350656258,1,50.02106534411251,3.5
+duffing,Duffing oscillator,tvq_tuned,TVQ+ tuned,1,4,0.0026127877915281,True,0.0023392881494296,1,0.836787375815693,3.5
+duffing,Duffing oscillator,tvq_tuned,TVQ+ tuned,2,4,0.0011240291561583,True,0.0012278220820755,1,0.7824634456514697,3.5
+duffing,Duffing oscillator,tvq_tuned,TVQ+ tuned,3,4,0.0018261675820073,True,0.0015937448372141,2,51.1059410203654,2.5
+duffing,Duffing oscillator,tvq_tuned,TVQ+ tuned,4,4,0.0017821493843655,True,0.0012419440059725,2,150.08940546862132,2.5
+duffing,Duffing oscillator,tvq_tuned,TVQ+ tuned,5,4,0.0074894843521092,True,0.0042464916422284,1,50.022806327296195,3.5
+duffing,Duffing oscillator,tvq_tuned,TVQ+ tuned,6,4,0.0019042723511146,True,0.0028604606646817,2,150.00750375776425,2.5
+duffing,Duffing oscillator,tvq_tuned,TVQ+ tuned,7,4,0.0047791277690365,True,0.0049448440860076,2,150.0116588798387,2.5
+duffing,Duffing oscillator,tvq_tuned,TVQ+ tuned,8,4,0.0024778045797406,True,0.0025060856620067,1,50.00753950801974,3.5
+duffing,Duffing oscillator,tvq_tuned,TVQ+ tuned,9,4,0.0011885042537534,True,0.0042952172817277,1,50.00629739269454,3.5
+duffing,Duffing oscillator,tvq_tuned,TVQ+ tuned,10,4,0.003125315069445,True,0.0041429553573562,1,50.02333335095417,3.5
+duffing,Duffing oscillator,tvq_tuned,TVQ+ tuned,11,4,0.0022176704931922,True,0.0027554428238639,1,0.9666776116788052,3.5
+duffing,Duffing oscillator,wo_epig,TVQ+ w/o EPIG,0,4,0.0031372345017169,True,0.0030646830392955,2,150.01665765309875,2.5
+duffing,Duffing oscillator,wo_epig,TVQ+ w/o EPIG,1,4,0.0023741092286801,True,0.0019145906588328,2,2.05490072933216,2.5
+duffing,Duffing oscillator,wo_epig,TVQ+ w/o EPIG,2,4,0.0011044352747231,True,0.0040162033409328,2,100.80373498384164,2.5
+duffing,Duffing oscillator,wo_epig,TVQ+ w/o EPIG,3,4,0.0053753196835018,True,0.0056101357415873,2,51.12830883550761,2.5
+duffing,Duffing oscillator,wo_epig,TVQ+ w/o EPIG,4,4,0.0022523768723291,True,0.0074984774422766,2,150.08914420530397,2.5
+duffing,Duffing oscillator,wo_epig,TVQ+ w/o EPIG,5,4,0.0034338608461343,True,0.0074288735888096,2,150.29130939499254,2.5
+duffing,Duffing oscillator,wo_epig,TVQ+ w/o EPIG,6,4,0.0008772898456992,True,0.0038005358820343,1,50.03156065218961,3.5
+duffing,Duffing oscillator,wo_epig,TVQ+ w/o EPIG,7,4,0.0052194096150914,True,0.0058389157567874,2,150.01187902076174,2.5
+duffing,Duffing oscillator,wo_epig,TVQ+ w/o EPIG,8,4,0.0049912758673391,True,0.0077893459793654,1,50.07117786259553,3.5
+duffing,Duffing oscillator,wo_epig,TVQ+ w/o EPIG,9,4,0.00445475468073,True,0.0058589673822088,1,50.00816530542687,3.5
+duffing,Duffing oscillator,wo_epig,TVQ+ w/o EPIG,10,4,0.003241045658579,True,0.0046649099002808,1,50.029650463792386,3.5
+duffing,Duffing oscillator,wo_epig,TVQ+ w/o EPIG,11,4,0.0039414713827201,True,0.003768946252335,1,1.0055351813788267,3.5
+duffing,Duffing oscillator,wo_fisher,TVQ+ w/o Fisher,0,4,0.0031372345017169,True,0.0030646830392955,2,150.01665765309875,2.5
+duffing,Duffing oscillator,wo_fisher,TVQ+ w/o Fisher,1,4,0.0027850647737585,True,0.0027948930283271,2,2.0546349017132024,2.5
+duffing,Duffing oscillator,wo_fisher,TVQ+ w/o Fisher,2,4,0.0011581458102671,True,0.001350073696378,1,0.7803130785150082,3.5
+duffing,Duffing oscillator,wo_fisher,TVQ+ w/o Fisher,3,4,0.0022309015539145,True,0.0025077362324307,2,51.10961844084087,2.5
+duffing,Duffing oscillator,wo_fisher,TVQ+ w/o Fisher,4,4,0.0022523768723291,True,0.0074984774422766,2,150.08914420530397,2.5
+duffing,Duffing oscillator,wo_fisher,TVQ+ w/o Fisher,5,4,0.0028414943295244,True,0.0072601046563468,2,50.99965176185158,2.5
+duffing,Duffing oscillator,wo_fisher,TVQ+ w/o Fisher,6,4,0.0010064470991675,True,0.0044342869707561,1,50.031625230816346,3.5
+duffing,Duffing oscillator,wo_fisher,TVQ+ w/o Fisher,7,4,0.0051669826643818,True,0.0045410509847244,2,150.0103043349247,2.5
+duffing,Duffing oscillator,wo_fisher,TVQ+ w/o Fisher,8,4,0.0053039554075236,True,0.0086160470476679,1,50.02754113786567,3.5
+duffing,Duffing oscillator,wo_fisher,TVQ+ w/o Fisher,9,4,0.0046358400850909,True,0.0049854290198024,1,50.00742823819446,3.5
+duffing,Duffing oscillator,wo_fisher,TVQ+ w/o Fisher,10,4,0.003125315069445,True,0.0041429553573562,1,50.02333335095417,3.5
+duffing,Duffing oscillator,wo_fisher,TVQ+ w/o Fisher,11,4,0.0019317215272732,True,0.0038776241979367,1,0.9793791829935763,3.5
+duffing,Duffing oscillator,wo_mdl,TVQ+ w/o MDL,0,4,0.0027022094849846,True,0.0012405350656258,1,50.02106534411251,3.5
+duffing,Duffing oscillator,wo_mdl,TVQ+ w/o MDL,1,4,0.0026127877915281,True,0.0023392881494296,1,0.836787375815693,3.5
+duffing,Duffing oscillator,wo_mdl,TVQ+ w/o MDL,2,4,0.0011240291561583,True,0.0012278220820755,1,0.7824634456514697,3.5
+duffing,Duffing oscillator,wo_mdl,TVQ+ w/o MDL,3,4,0.0018261675820073,True,0.0015937448372141,2,51.1059410203654,2.5
+duffing,Duffing oscillator,wo_mdl,TVQ+ w/o MDL,4,4,0.0022523768723291,True,0.0074984774422766,2,150.08914420530397,2.5
+duffing,Duffing oscillator,wo_mdl,TVQ+ w/o MDL,5,4,0.0014024391204671,True,0.0021031051262415,2,50.99648474373459,2.5
+duffing,Duffing oscillator,wo_mdl,TVQ+ w/o MDL,6,4,0.0006428552078782,True,0.0022425871184736,2,150.00714721587744,2.5
+duffing,Duffing oscillator,wo_mdl,TVQ+ w/o MDL,7,4,0.0052194096150914,True,0.0058389157567874,2,150.01187902076174,2.5
+duffing,Duffing oscillator,wo_mdl,TVQ+ w/o MDL,8,4,0.0024778045797406,True,0.0025060856620067,1,50.00753950801974,3.5
+duffing,Duffing oscillator,wo_mdl,TVQ+ w/o MDL,9,4,0.0011885042537534,True,0.0042952172817277,1,50.00629739269454,3.5
+duffing,Duffing oscillator,wo_mdl,TVQ+ w/o MDL,10,4,0.003125315069445,True,0.0041429553573562,1,50.02333335095417,3.5
+duffing,Duffing oscillator,wo_mdl,TVQ+ w/o MDL,11,4,0.0022176704931922,True,0.0027554428238639,1,0.9666776116788052,3.5
+duffing,Duffing oscillator,wo_risk,TVQ+ w/o risk,0,4,0.0027022094849846,True,0.0012405350656258,1,50.02106534411251,3.5
+duffing,Duffing oscillator,wo_risk,TVQ+ w/o risk,1,4,0.0026127877915281,True,0.0023392881494296,1,0.836787375815693,3.5
+duffing,Duffing oscillator,wo_risk,TVQ+ w/o risk,2,4,0.0011240291561583,True,0.0012278220820755,1,0.7824634456514697,3.5
+duffing,Duffing oscillator,wo_risk,TVQ+ w/o risk,3,4,0.0018261675820073,True,0.0015937448372141,2,51.1059410203654,2.5
+duffing,Duffing oscillator,wo_risk,TVQ+ w/o risk,4,4,0.0014191156773857,True,0.0044347793419633,2,51.04099558927183,2.5
+duffing,Duffing oscillator,wo_risk,TVQ+ w/o risk,5,4,0.0014024391204671,True,0.0021031051262415,2,50.99648474373459,2.5
+duffing,Duffing oscillator,wo_risk,TVQ+ w/o risk,6,4,0.0026655690657784,True,0.0035350090452163,2,150.00663804053298,2.5
+duffing,Duffing oscillator,wo_risk,TVQ+ w/o risk,7,4,0.0052194096150914,True,0.0058389157567874,2,150.01187902076174,2.5
+duffing,Duffing oscillator,wo_risk,TVQ+ w/o risk,8,4,0.0024778045797406,True,0.0025060856620067,1,50.00753950801974,3.5
+duffing,Duffing oscillator,wo_risk,TVQ+ w/o risk,9,4,0.0011885042537534,True,0.0042952172817277,1,50.00629739269454,3.5
+duffing,Duffing oscillator,wo_risk,TVQ+ w/o risk,10,4,0.003125315069445,True,0.0041429553573562,1,50.02333335095417,3.5
+duffing,Duffing oscillator,wo_risk,TVQ+ w/o risk,11,4,0.0022176704931922,True,0.0027554428238639,1,0.9666776116788052,3.5
+duffing,Duffing oscillator,wo_support,TVQ+ w/o support,0,4,0.0051957673021774,True,0.0078973041247542,1,50.02318271895572,3.5
+duffing,Duffing oscillator,wo_support,TVQ+ w/o support,1,4,0.0021201515496257,True,0.0051372974036076,1,0.8348943638388615,3.5
+duffing,Duffing oscillator,wo_support,TVQ+ w/o support,2,4,0.0020595111806921,True,0.0066382447192579,1,0.777267232894877,3.5
+duffing,Duffing oscillator,wo_support,TVQ+ w/o support,3,4,0.000883461678311,True,0.0061563215427743,2,150.0116003859116,2.5
+duffing,Duffing oscillator,wo_support,TVQ+ w/o support,4,4,0.002445707084749,True,0.0082575381186304,2,150.01532419832006,2.5
+duffing,Duffing oscillator,wo_support,TVQ+ w/o support,5,4,0.0019637787948271,True,0.0130396546549064,2,150.01215360910834,2.5
+duffing,Duffing oscillator,wo_support,TVQ+ w/o support,6,4,0.0014187988068522,True,0.0058350620688006,1,50.08156706591665,3.5
+duffing,Duffing oscillator,wo_support,TVQ+ w/o support,7,4,0.0057314888345328,True,0.0034570794077119,2,51.16726568251047,2.5
+duffing,Duffing oscillator,wo_support,TVQ+ w/o support,8,4,0.0067245231441838,True,0.0058476499639202,2,50.69391645721688,2.5
+duffing,Duffing oscillator,wo_support,TVQ+ w/o support,9,4,0.0032279446835289,True,0.001868244007738,1,50.013329477129936,3.5
+duffing,Duffing oscillator,wo_support,TVQ+ w/o support,10,4,0.0092436487659057,True,0.0083003287729529,1,50.03533909184177,3.5
+duffing,Duffing oscillator,wo_support,TVQ+ w/o support,11,4,0.0025925255949488,True,0.0054015013075682,1,0.9684280102729386,3.5
+forcedduffing,Forced Duffing,fisher,Fisher,0,8,0.0018127896858984,False,0.0963232550734588,9,50.14608674935374,0.0
+forcedduffing,Forced Duffing,fisher,Fisher,1,8,0.0006870722162274,False,0.0822389217271549,6,50.64012697955285,2.0
+forcedduffing,Forced Duffing,fisher,Fisher,2,8,0.0013366244670354,True,0.0018200270414112,2,1.4331439312643686,5.5
+forcedduffing,Forced Duffing,fisher,Fisher,3,8,0.0007360490491674,False,0.1145217491905046,9,50.019869520774996,0.0
+forcedduffing,Forced Duffing,fisher,Fisher,4,8,0.0007703596592289,True,0.060247346057752,4,50.00701154718507,3.5
+forcedduffing,Forced Duffing,fisher,Fisher,5,8,0.0009273697206175,True,0.0030650072023095,4,150.03162795496613,3.5
+forcedduffing,Forced Duffing,fisher,Fisher,6,8,0.0007543816031256,False,0.0880282163117438,9,50.01007036428905,0.0
+forcedduffing,Forced Duffing,fisher,Fisher,7,8,0.0007431467563429,True,0.0023448778799771,8,150.0556873645576,0.5
+forcedduffing,Forced Duffing,fisher,Fisher,8,8,0.000698589179492,True,0.0624681511657638,7,150.00902543335076,1.5
+forcedduffing,Forced Duffing,fisher,Fisher,9,8,0.0013237263292692,False,0.0949827088133036,3,150.00976147855854,2.0
+forcedduffing,Forced Duffing,fisher,Fisher,10,8,0.0006845963845877,False,0.0923937117396555,3,50.0766405766852,5.0
+forcedduffing,Forced Duffing,fisher,Fisher,11,8,0.0016366701981354,False,0.0817584213747885,2,50.43888911077468,5.0
+forcedduffing,Forced Duffing,random,Random,0,8,0.0012358222769797,False,0.1563399688333861,9,52.05611977871654,0.0
+forcedduffing,Forced Duffing,random,Random,1,8,0.0015868403556793,True,0.0010950918281261,3,150.97395941243562,5.5
+forcedduffing,Forced Duffing,random,Random,2,8,0.0017275375702145,True,0.0020526103987862,5,1.4411876413424318,3.5
+forcedduffing,Forced Duffing,random,Random,3,8,0.0008696246351279,False,0.1784871828479532,9,50.362808702285605,0.0
+forcedduffing,Forced Duffing,random,Random,4,8,0.002295482509355,False,0.1692583143932824,9,250.28697687232685,0.0
+forcedduffing,Forced Duffing,random,Random,5,8,0.0020914042041805,True,0.0559394752206063,5,152.2815742138898,1.5
+forcedduffing,Forced Duffing,random,Random,6,8,0.0015861612013822,False,0.0821332140469753,5,50.26764773538019,3.0
+forcedduffing,Forced Duffing,random,Random,7,8,0.0010486040705911,True,0.0027276079892071,6,150.8016312729472,2.5
+forcedduffing,Forced Duffing,random,Random,8,8,0.0008993109182285,False,0.1187703121861868,5,150.99679577131272,2.0
+forcedduffing,Forced Duffing,random,Random,9,8,0.0011192011184049,True,0.0742457289588286,1,150.62452858021433,3.5
+forcedduffing,Forced Duffing,random,Random,10,8,0.0023641833840291,True,0.0042027633410857,2,51.255503614485455,6.5
+forcedduffing,Forced Duffing,random,Random,11,8,0.0006503939672974,True,0.0042659586647458,6,50.5074415450184,2.5
+forcedduffing,Forced Duffing,tvq_full,TVQ+ full,0,8,0.0010992202065377,True,0.0011295059228375,6,50.10311156458915,2.5
+forcedduffing,Forced Duffing,tvq_full,TVQ+ full,1,8,0.0024234758942039,False,0.1620274630486167,9,50.41139346889366,0.0
+forcedduffing,Forced Duffing,tvq_full,TVQ+ full,2,8,0.0009110776861088,True,0.0016038829465642,7,1.437745744675508,1.5
+forcedduffing,Forced Duffing,tvq_full,TVQ+ full,3,8,0.0006177215604841,False,0.1138657568236665,2,50.050109543149716,3.0
+forcedduffing,Forced Duffing,tvq_full,TVQ+ full,4,8,0.0016587563773007,True,0.001242398440465,7,50.16543248733099,1.5
+forcedduffing,Forced Duffing,tvq_full,TVQ+ full,5,8,0.0007593704483691,True,0.0615595982144846,1,50.03439337987963,4.5
+forcedduffing,Forced Duffing,tvq_full,TVQ+ full,6,8,0.0007745079078802,False,0.1218222636450174,9,50.0536719170224,0.0
+forcedduffing,Forced Duffing,tvq_full,TVQ+ full,7,8,0.0002738735668047,True,0.0012473878470272,7,150.0367102774858,1.5
+forcedduffing,Forced Duffing,tvq_full,TVQ+ full,8,8,0.0007652066317112,False,0.1019887308257733,9,50.56265817183986,0.0
+forcedduffing,Forced Duffing,tvq_full,TVQ+ full,9,8,0.0008083661274577,True,0.0650439732658963,3,150.01256635822068,2.5
+forcedduffing,Forced Duffing,tvq_full,TVQ+ full,10,8,0.0004146952428759,True,0.0571204749711579,6,50.097082570706874,2.5
+forcedduffing,Forced Duffing,tvq_full,TVQ+ full,11,8,0.0016016848148919,True,0.0007406514837237,2,150.01082784062504,4.5
+forcedduffing,Forced Duffing,tvq_tuned,TVQ+ tuned,0,8,0.0007333596992874,True,0.0600015575860867,7,50.10159845331857,1.5
+forcedduffing,Forced Duffing,tvq_tuned,TVQ+ tuned,1,8,0.0024234758942039,False,0.1620274630486167,9,50.41139346889366,0.0
+forcedduffing,Forced Duffing,tvq_tuned,TVQ+ tuned,2,8,0.0009603717815628,True,0.001373108229558,5,1.437469115295827,2.5
+forcedduffing,Forced Duffing,tvq_tuned,TVQ+ tuned,3,8,0.0006748093327689,False,0.0857407403018594,3,50.14772380801518,4.0
+forcedduffing,Forced Duffing,tvq_tuned,TVQ+ tuned,4,8,0.0010147152217225,True,0.0652778334631134,5,50.17825310800074,2.5
+forcedduffing,Forced Duffing,tvq_tuned,TVQ+ tuned,5,8,0.0009071681799529,True,0.0640819660174723,1,50.03592127283462,5.5
+forcedduffing,Forced Duffing,tvq_tuned,TVQ+ tuned,6,8,0.0012573496966145,True,0.0573762636749413,3,50.0516106984039,4.5
+forcedduffing,Forced Duffing,tvq_tuned,TVQ+ tuned,7,8,0.0009777926968032,True,0.0610437477833002,5,150.01461173885522,3.5
+forcedduffing,Forced Duffing,tvq_tuned,TVQ+ tuned,8,8,0.0014370610370022,True,0.0639632532470365,2,50.169836280398606,6.5
+forcedduffing,Forced Duffing,tvq_tuned,TVQ+ tuned,9,8,0.0012172435611952,False,0.0868697598656244,3,150.01657819265964,5.0
+forcedduffing,Forced Duffing,tvq_tuned,TVQ+ tuned,10,8,0.00059382708358,True,0.0944953672574137,6,50.09711815389371,1.5
+forcedduffing,Forced Duffing,tvq_tuned,TVQ+ tuned,11,8,0.0011751729639196,True,0.0020569726095353,2,50.420974803847336,4.5
+forcedduffing,Forced Duffing,wo_epig,TVQ+ w/o EPIG,0,8,0.0015236098213157,False,0.1036251817330354,4,50.164413703029496,1.0
+forcedduffing,Forced Duffing,wo_epig,TVQ+ w/o EPIG,1,8,0.0009550869539161,False,0.0900363643289726,9,50.409726327109595,0.0
+forcedduffing,Forced Duffing,wo_epig,TVQ+ w/o EPIG,2,8,0.0011551656070871,False,0.0929018036852096,5,1.440185139571702,3.0
+forcedduffing,Forced Duffing,wo_epig,TVQ+ w/o EPIG,3,8,0.0014565119048785,True,0.0021608848721758,3,50.15073166043358,3.5
+forcedduffing,Forced Duffing,wo_epig,TVQ+ w/o EPIG,4,8,0.002068888636923,False,0.1260765114652529,9,50.207374921976296,0.0
+forcedduffing,Forced Duffing,wo_epig,TVQ+ w/o EPIG,5,8,0.000893549124234,False,0.0991161312462259,1,50.03580327174378,2.0
+forcedduffing,Forced Duffing,wo_epig,TVQ+ w/o EPIG,6,8,0.0030682884430425,True,0.0622515069354212,4,50.05465584885516,3.5
+forcedduffing,Forced Duffing,wo_epig,TVQ+ w/o EPIG,7,8,0.0017375668436797,False,0.1046452234871229,4,51.44870226292877,3.0
+forcedduffing,Forced Duffing,wo_epig,TVQ+ w/o EPIG,8,8,0.0009231535564805,False,0.1149975554490954,9,50.93314538013429,0.0
+forcedduffing,Forced Duffing,wo_epig,TVQ+ w/o EPIG,9,8,0.0019689746547688,True,0.0007365145296051,4,150.92216642341847,3.5
+forcedduffing,Forced Duffing,wo_epig,TVQ+ w/o EPIG,10,8,0.0010456218763832,True,0.0619079620044313,7,50.09872763954076,1.5
+forcedduffing,Forced Duffing,wo_epig,TVQ+ w/o EPIG,11,8,0.0017208966501109,True,0.0589688392388963,4,150.0108539265109,3.5
+forcedduffing,Forced Duffing,wo_fisher,TVQ+ w/o Fisher,0,8,0.0021097957699982,True,0.0585896797140765,6,50.11107019908355,1.5
+forcedduffing,Forced Duffing,wo_fisher,TVQ+ w/o Fisher,1,8,0.0015498614320291,False,0.1112780925708728,9,50.41006649529498,0.0
+forcedduffing,Forced Duffing,wo_fisher,TVQ+ w/o Fisher,2,8,0.0016861441753227,True,0.0942561808349439,8,1.4396610033594428,0.5
+forcedduffing,Forced Duffing,wo_fisher,TVQ+ w/o Fisher,3,8,0.0020522370455757,False,0.1192221132535519,2,50.05182334850748,4.0
+forcedduffing,Forced Duffing,wo_fisher,TVQ+ w/o Fisher,4,8,0.0009454377265291,True,0.0565470606447879,6,50.17671232258329,1.5
+forcedduffing,Forced Duffing,wo_fisher,TVQ+ w/o Fisher,5,8,0.0008904891993508,True,0.0580787296304321,1,50.03528949464736,4.5
+forcedduffing,Forced Duffing,wo_fisher,TVQ+ w/o Fisher,6,8,0.0014637632964281,False,0.1137175029069627,9,50.0540771218468,0.0
+forcedduffing,Forced Duffing,wo_fisher,TVQ+ w/o Fisher,7,8,0.0009808575378782,True,0.0585908757259252,4,51.4395510492965,4.5
+forcedduffing,Forced Duffing,wo_fisher,TVQ+ w/o Fisher,8,8,0.0011067554567134,True,0.0615505600906613,8,50.56680980063869,0.5
+forcedduffing,Forced Duffing,wo_fisher,TVQ+ w/o Fisher,9,8,0.0006413743230854,True,0.0012201890375982,3,150.01098030168532,5.5
+forcedduffing,Forced Duffing,wo_fisher,TVQ+ w/o Fisher,10,8,0.0006656417998582,True,0.070493086785843,8,50.098338470624576,0.5
+forcedduffing,Forced Duffing,wo_fisher,TVQ+ w/o Fisher,11,8,0.0016016848148919,True,0.0007406514837237,2,150.01082784062504,4.5
+forcedduffing,Forced Duffing,wo_mdl,TVQ+ w/o MDL,0,8,0.0007333596992874,True,0.0600015575860867,7,50.10159845331857,1.5
+forcedduffing,Forced Duffing,wo_mdl,TVQ+ w/o MDL,1,8,0.0024234758942039,False,0.1620274630486167,9,50.41139346889366,0.0
+forcedduffing,Forced Duffing,wo_mdl,TVQ+ w/o MDL,2,8,0.0024107528662193,True,0.0665357561622792,7,1.4449106988130167,1.5
+forcedduffing,Forced Duffing,wo_mdl,TVQ+ w/o MDL,3,8,0.0016338998856596,True,0.0602489459884587,3,50.15009206277863,3.5
+forcedduffing,Forced Duffing,wo_mdl,TVQ+ w/o MDL,4,8,0.0007564411570846,True,0.0029748972659773,5,50.17756572986331,3.5
+forcedduffing,Forced Duffing,wo_mdl,TVQ+ w/o MDL,5,8,0.0011897219937792,False,0.0790193458758657,1,50.03732478420534,1.0
+forcedduffing,Forced Duffing,wo_mdl,TVQ+ w/o MDL,6,8,0.0005708421822661,True,0.0003792419025237,3,50.05126744464672,4.5
+forcedduffing,Forced Duffing,wo_mdl,TVQ+ w/o MDL,7,8,0.0009777926968032,True,0.0610437477833002,5,150.01461173885522,3.5
+forcedduffing,Forced Duffing,wo_mdl,TVQ+ w/o MDL,8,8,0.0007355533567358,False,0.1010692224253628,9,50.17016278144858,0.0
+forcedduffing,Forced Duffing,wo_mdl,TVQ+ w/o MDL,9,8,0.0016893855077085,True,0.0019458649988815,3,150.02553010838005,4.5
+forcedduffing,Forced Duffing,wo_mdl,TVQ+ w/o MDL,10,8,0.0004146952428759,True,0.0571204749711579,6,50.097082570706874,2.5
+forcedduffing,Forced Duffing,wo_mdl,TVQ+ w/o MDL,11,8,0.0004977251616139,True,0.0702319342109004,3,50.42062901180016,4.5
+forcedduffing,Forced Duffing,wo_risk,TVQ+ w/o risk,0,8,0.0007268007979325,True,0.0011295511936596,7,50.102244929803064,1.5
+forcedduffing,Forced Duffing,wo_risk,TVQ+ w/o risk,1,8,0.0024234758942039,False,0.1620274630486167,9,50.41139346889366,0.0
+forcedduffing,Forced Duffing,wo_risk,TVQ+ w/o risk,2,8,0.0010515055155748,True,0.0012773280801112,5,1.4374452013541388,2.5
+forcedduffing,Forced Duffing,wo_risk,TVQ+ w/o risk,3,8,0.0006177215604841,False,0.1138657568236665,2,50.050109543149716,3.0
+forcedduffing,Forced Duffing,wo_risk,TVQ+ w/o risk,4,8,0.0006655413508071,False,0.1072795906193024,9,50.165129587833384,0.0
+forcedduffing,Forced Duffing,wo_risk,TVQ+ w/o risk,5,8,0.0007593704483691,True,0.0615595982144846,1,50.03439337987963,4.5
+forcedduffing,Forced Duffing,wo_risk,TVQ+ w/o risk,6,8,0.0007745079078802,False,0.1218222636450174,9,50.0536719170224,0.0
+forcedduffing,Forced Duffing,wo_risk,TVQ+ w/o risk,7,8,0.0002738735668047,True,0.0012473878470272,7,150.0367102774858,1.5
+forcedduffing,Forced Duffing,wo_risk,TVQ+ w/o risk,8,8,0.0005524127759233,True,0.0010610248179785,8,50.55875300969933,0.5
+forcedduffing,Forced Duffing,wo_risk,TVQ+ w/o risk,9,8,0.0008083661274577,True,0.0650439732658963,3,150.01256635822068,2.5
+forcedduffing,Forced Duffing,wo_risk,TVQ+ w/o risk,10,8,0.0004146952428759,True,0.0571204749711579,6,50.097082570706874,2.5
+forcedduffing,Forced Duffing,wo_risk,TVQ+ w/o risk,11,8,0.0016016848148919,True,0.0007406514837237,2,150.01082784062504,4.5
+forcedduffing,Forced Duffing,wo_support,TVQ+ w/o support,0,8,0.0023609931735142,True,0.0666912150190336,6,50.14854987899747,1.5
+forcedduffing,Forced Duffing,wo_support,TVQ+ w/o support,1,8,0.0015386850979168,False,0.0830627620876819,7,50.09961034292902,1.0
+forcedduffing,Forced Duffing,wo_support,TVQ+ w/o support,2,8,0.0015080497354547,True,0.0016924078274674,6,1.4374621517913044,1.5
+forcedduffing,Forced Duffing,wo_support,TVQ+ w/o support,3,8,0.0011568666545872,True,0.0009295320717238,2,50.02355904105665,2.5
+forcedduffing,Forced Duffing,wo_support,TVQ+ w/o support,4,8,0.0005014232012543,True,0.0652362472033454,7,50.15770244115261,1.5
+forcedduffing,Forced Duffing,wo_support,TVQ+ w/o support,5,8,0.0009905484569223,True,0.0006565015722979,4,150.03445949186218,4.5
+forcedduffing,Forced Duffing,wo_support,TVQ+ w/o support,6,8,0.0011370566937349,True,0.0013381136486557,1,50.034986129179096,2.5
+forcedduffing,Forced Duffing,wo_support,TVQ+ w/o support,7,8,0.00279192556079,False,0.1034409720075447,9,150.02081586736463,0.0
+forcedduffing,Forced Duffing,wo_support,TVQ+ w/o support,8,8,0.0004000041797038,False,0.1047118669611276,9,50.53898512386769,0.0
+forcedduffing,Forced Duffing,wo_support,TVQ+ w/o support,9,8,0.0021895274607547,True,0.0008583216452253,5,50.02222423798666,3.5
+forcedduffing,Forced Duffing,wo_support,TVQ+ w/o support,10,8,0.0017242484602059,True,0.065040236946997,4,50.54476672308277,3.5
+forcedduffing,Forced Duffing,wo_support,TVQ+ w/o support,11,8,0.0010162586128712,True,0.0637284029822855,3,50.9238221499542,3.5

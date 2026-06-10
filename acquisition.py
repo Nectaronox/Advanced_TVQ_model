@@ -7,7 +7,7 @@ Implements the full TVQ+ objective from the paper:
 """
 from __future__ import annotations
 import numpy as np
-from dataclasses import dataclass
+from dataclasses import dataclass, replace
 from typing import List, Tuple, Optional
 
 from sindy_engine import (
@@ -464,7 +464,7 @@ def select_fisher_only(system, data, candidates, config=None):
 
 POLICIES = [
     "random", "fisher", "max_variance", "max_disagreement",
-    "support_entropy", "tvq_plus",
+    "support_entropy", "tvq_plus", "tvq_tuned",
 ]
 
 
@@ -501,6 +501,22 @@ def select_query(
     elif policy == "tvq_plus":
         scores = score_candidates_tvq_plus(
             system, data, candidates, config=config, rng=rng,
+        )
+        return int(np.argmax(scores.tvq_plus)), scores
+
+    elif policy == "tvq_tuned":
+        tuned = replace(
+            config,
+            lambda_T=0.38,
+            lambda_F=0.36,
+            lambda_S=0.20,
+            lambda_M=0.03,
+            lambda_C=0.02,
+            lambda_U=0.01,
+            use_sig=True,
+        )
+        scores = score_candidates_tvq_plus(
+            system, data, candidates, config=tuned, rng=rng,
         )
         return int(np.argmax(scores.tvq_plus)), scores
 
